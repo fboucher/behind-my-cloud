@@ -3,7 +3,7 @@ layout: post
 title: What will we learn today?
 featured-image: https://img.youtube.com/vi/8UjI9IVmQvo/hqdefault.jpg
 date: 2026-12-02  06:30 -0500
-categories:  2d6-dungeon-app
+categories:  notebookmark
 ---
 
 ## Summary
@@ -20,7 +20,7 @@ In this stream, Frank navigated the "fried brain" reality of development, troubl
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: notebookmark - https://github.com/FBoucher/notebookmark
 
 ### Game Results
 
