@@ -20,7 +20,7 @@ Frank tackled a "budget-friendly" refactor of his URL shortener, successfully de
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### Game Results
 

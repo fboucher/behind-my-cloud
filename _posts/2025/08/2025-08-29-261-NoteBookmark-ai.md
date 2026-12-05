@@ -18,7 +18,7 @@ In this stream, frank shares some c# code do to call Reka AI APIs using the .NET
 
 ### Project
 
-All the code for this project is available on GitHub: NoteBookmark - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub: NoteBookmark - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)
 
 ### Raids
 

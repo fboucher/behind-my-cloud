@@ -18,7 +18,7 @@ Both projects have been finish and their documentation completed. I am now worki
 
 ### Project
 
-All the code for this project is available on GitHub: tinyblazoradmin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: tinyblazoradmin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 
 ### TodDos
 

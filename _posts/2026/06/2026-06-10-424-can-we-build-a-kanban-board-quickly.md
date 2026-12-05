@@ -20,7 +20,7 @@ In this stream, Frank kicks off a new open-source project called Kanban DMZ, a h
 
 ### Project
 
-All the code for this project is available on GitHub: kanban-dmz - https://github.com/FBoucher/kanban-dmz
+All the code for this project is available on GitHub: kanban-dmz - [https://github.com/FBoucher/kanban-dmz](https://github.com/FBoucher/kanban-dmz)
 
 ### Game Results
 

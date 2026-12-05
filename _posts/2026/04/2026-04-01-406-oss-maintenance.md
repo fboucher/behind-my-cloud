@@ -20,7 +20,7 @@ categories: maintenance
 
 ### Project
 
-All the code for this project is available on GitHub: oss-maintenance - https://github.com/FBoucher/oss-maintenance
+All the code for this project is available on GitHub: oss-maintenance - [https://github.com/FBoucher/oss-maintenance](https://github.com/FBoucher/oss-maintenance)
 
 ### Game Results
 

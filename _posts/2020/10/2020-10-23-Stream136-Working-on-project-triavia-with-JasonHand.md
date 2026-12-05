@@ -31,7 +31,7 @@ In this live stream session, Frank is joinned by Jason to contibue the work on t
 
 ## Project
 
-All the code for this project is available on GitHub: triavia - https://github.com/FBoucher/triavia
+All the code for this project is available on GitHub: triavia - [https://github.com/FBoucher/triavia](https://github.com/FBoucher/triavia)
 
 ## New Followers
 

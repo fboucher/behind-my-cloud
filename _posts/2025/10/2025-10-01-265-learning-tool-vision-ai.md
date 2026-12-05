@@ -18,7 +18,7 @@ In this stream, Frank works on a demo application to showcase Vision AI API capa
 
 ### Project
 
-All the code for this project is available on GitHub: learning-tool - https://github.com/FBoucher/learning-tool
+All the code for this project is available on GitHub: learning-tool - [https://github.com/FBoucher/learning-tool](https://github.com/FBoucher/learning-tool)
 
 ### Game Results
 

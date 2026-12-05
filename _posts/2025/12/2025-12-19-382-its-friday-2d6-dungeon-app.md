@@ -21,7 +21,7 @@ Today’s stream looked like it would be an easy win: upgrade 2D6 Dungeon to .NE
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: 2d6-dungeon-app - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Game Results
 

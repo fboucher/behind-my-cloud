@@ -18,7 +18,7 @@ Kind of a quiet Friday, that one but we achieved so much! We are getting very ve
 
 ### Project
 
-All the code for this project is available on GitHub: tinyblazoradmin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: tinyblazoradmin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 
 ### TodDos
 

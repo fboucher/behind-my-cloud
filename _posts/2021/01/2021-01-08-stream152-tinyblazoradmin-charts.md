@@ -19,7 +19,7 @@ In this live stream session, Frank is working on the Tiny Blazor Admin project a
 
 ### Project
 
-All the code for this project is available on GitHub: Tiny Blazor Admin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: Tiny Blazor Admin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 
 ### TodDos
 

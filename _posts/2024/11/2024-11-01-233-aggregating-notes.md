@@ -18,4 +18,4 @@ The NoteBookmark project is a website used to take notes on/ about different thi
 
 ### Project
 
-All the code for this project is available on GitHub:  - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub:  - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)

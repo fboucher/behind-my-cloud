@@ -18,7 +18,7 @@ In this stream, Frank start building an MCP server to check/ search in the speci
 
 ### Project
 
-All the code for this project is available on GitHub: check-in-doc-mcp - https://github.com/FBoucher/check-in-doc-mcp
+All the code for this project is available on GitHub: check-in-doc-mcp - [https://github.com/FBoucher/check-in-doc-mcp](https://github.com/FBoucher/check-in-doc-mcp)
 
 ### Game Results
 

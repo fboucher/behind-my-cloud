@@ -33,7 +33,7 @@ In this live stream session, Frank is joinned by Jason to start a new project: a
 Project
 -------
 
-https://github.com/FBoucher/triavia
+[https://github.com/FBoucher/triavia](https://github.com/FBoucher/triavia)
 
 
 ## Game Results

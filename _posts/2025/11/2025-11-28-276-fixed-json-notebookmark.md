@@ -20,7 +20,7 @@ Worked on NoteBookmark’s AI-powered suggestions: wired up parameter binding, f
 
 ### Project
 
-All the code for this project is available on GitHub: notebookmark - https://github.com/FBoucher/notebookmark
+All the code for this project is available on GitHub: notebookmark - [https://github.com/FBoucher/notebookmark](https://github.com/FBoucher/notebookmark)
 
 ### Game Results
 

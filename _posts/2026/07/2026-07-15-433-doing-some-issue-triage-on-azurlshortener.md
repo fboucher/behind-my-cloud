@@ -20,7 +20,7 @@ In this stream, Frank returned to his roots and did some much-needed issue triag
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### Notes/ References / Snippets
 

@@ -17,7 +17,7 @@ In this stream, Frank try to puts all the pieces together to understand how to u
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: 2d6-dungeon-app - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Game Results
 

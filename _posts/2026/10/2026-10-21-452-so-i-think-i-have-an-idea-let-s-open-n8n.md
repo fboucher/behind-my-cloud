@@ -20,7 +20,7 @@ In this stream, Frank kicked off a new series focused on building automations wi
 
 ### Project
 
-All the code for this project is available on GitHub: n8n-bdp - https://github.com/FBoucher/n8n-bdp
+All the code for this project is available on GitHub: n8n-bdp - [https://github.com/FBoucher/n8n-bdp](https://github.com/FBoucher/n8n-bdp)
 
 ### Game Results
 

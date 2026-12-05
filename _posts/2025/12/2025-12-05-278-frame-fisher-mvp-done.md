@@ -20,7 +20,7 @@ Continued working on FrameFisher, successfully implementing video upload, delete
 
 ### Project
 
-All the code for this project is available on GitHub: frame-fisher - https://github.com/FBoucher/frame-fisher
+All the code for this project is available on GitHub: frame-fisher - [https://github.com/FBoucher/frame-fisher](https://github.com/FBoucher/frame-fisher)
 
 ### Game Results
 

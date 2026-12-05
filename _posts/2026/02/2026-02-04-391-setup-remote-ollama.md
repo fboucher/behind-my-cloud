@@ -21,7 +21,7 @@ During this stream we We worked on configuring OpenCode and Copilot (in VS Code)
 
 ### Project
 
-All the code for this project is available on GitHub: learning - https://github.com/FBoucher/learning
+All the code for this project is available on GitHub: learning - [https://github.com/FBoucher/learning](https://github.com/FBoucher/learning)
 
 ### Game Results
 

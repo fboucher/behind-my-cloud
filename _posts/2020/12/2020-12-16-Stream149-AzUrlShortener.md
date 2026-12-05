@@ -31,7 +31,7 @@ In this live stream session, Frank is installing the software, SDK missing being
 
 #### Project
 
-All the code for this project is available on GitHub: tinyblazoradmin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: tinyblazoradmin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 
 
 #### Game Results

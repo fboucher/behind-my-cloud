@@ -18,7 +18,7 @@ Today we started by upgrading the NoteBookmark project to .NET 9 and all the pac
 
 ### Project
 
-All the code for this project is available on GitHub: NoteBookmark - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub: NoteBookmark - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)
 
 ### Game Results
 

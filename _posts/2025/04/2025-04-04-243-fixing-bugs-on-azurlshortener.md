@@ -19,7 +19,7 @@ In this live stream, we work on bug fix for our URL shortener project. The issue
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### TodDos
 

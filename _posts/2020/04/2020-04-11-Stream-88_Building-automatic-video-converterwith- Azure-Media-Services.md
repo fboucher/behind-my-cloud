@@ -35,7 +35,7 @@ He will migrate the code in GitHub and start ease the deployment of the solution
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Automatic Video Converter - https://github.com/FBoucher/Azure-Automatic-Video-Converter
+All the code for this project is available on GitHub: Azure Automatic Video Converter - [https://github.com/FBoucher/Azure-Automatic-Video-Converter](https://github.com/FBoucher/Azure-Automatic-Video-Converter)
 
 
 Goals

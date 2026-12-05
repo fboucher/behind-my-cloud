@@ -19,7 +19,7 @@ On this Wednesday AI stream, I kicked off the local-ai-search project — a loca
 
 ### Project
 
-All the code for this project is available on GitHub: local-ai-search - https://github.com/FBoucher/local-ai-search
+All the code for this project is available on GitHub: local-ai-search - [https://github.com/FBoucher/local-ai-search](https://github.com/FBoucher/local-ai-search)
 
 ### Game Results
 

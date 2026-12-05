@@ -19,7 +19,7 @@ Finally! This major refactoring of the project TinyBlazorAdmin is getting done! 
 
 ### Project
 
-All the code for this project is available on GitHub: tinyblazoradmin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: tinyblazoradmin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 
 ### Game Results
 

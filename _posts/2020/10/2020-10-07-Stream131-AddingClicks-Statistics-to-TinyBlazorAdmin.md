@@ -31,9 +31,9 @@ In this live stream session, Frank add more information about the short Urls cre
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Url Shortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: Azure Url Shortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
-All the code for this project is available on GitHub: Tiny Blazor Admin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: Tiny Blazor Admin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
-All the code for this project is available on GitHub: Cloud Bot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: Cloud Bot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 

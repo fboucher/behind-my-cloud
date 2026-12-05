@@ -21,7 +21,7 @@ Today we brainstorm a brand new project: Local AI Search, an app to tag and desc
 
 ### Project
 
-All the code for this project is available on GitHub: local-ai-search - https://github.com/FBoucher/local-ai-search
+All the code for this project is available on GitHub: local-ai-search - [https://github.com/FBoucher/local-ai-search](https://github.com/FBoucher/local-ai-search)
 
 ### Game Results
 

@@ -20,7 +20,7 @@ In this relaxed, "dark mode" stream, Frank tackled a persistent .NET SDK environ
 
 ### Project
 
-All the code for this project is available on GitHub: behind-my-cloud - https://github.com/FBoucher/behind-my-cloud
+All the code for this project is available on GitHub: behind-my-cloud - [https://github.com/FBoucher/behind-my-cloud](https://github.com/FBoucher/behind-my-cloud)
 
 ### Raids
 

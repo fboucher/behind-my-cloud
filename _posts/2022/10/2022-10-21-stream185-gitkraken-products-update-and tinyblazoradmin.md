@@ -19,7 +19,7 @@ In this live stream session, Frank is looking at the recent update of GitKraken 
 
 ### Project
 
-All the code for this project is available on GitHub: tinyblazoradmin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: tinyblazoradmin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 
 ### TodDos
 

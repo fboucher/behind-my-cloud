@@ -18,7 +18,7 @@ In this live stream session, Frank is working on the Twitch chatbot. The focus w
 
 ## Project
 
-All the code for this project is available on GitHub: CloudBot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: CloudBot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 ## TimeLogs
 

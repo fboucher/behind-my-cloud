@@ -21,7 +21,7 @@ We spent the day wrestling with AI dictation services and PipeWire audio drivers
 
 ### Project
 
-All the code for this project is available on GitHub: learning - https://github.com/FBoucher/learning
+All the code for this project is available on GitHub: learning - [https://github.com/FBoucher/learning](https://github.com/FBoucher/learning)
 
 ### Game Results
 

@@ -39,7 +39,7 @@ In this live stream session, Frank is working on the cloud bot. A JavaScript cha
 Project
 -------
 
-All the code for this project is available on GitHub: CloudBot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: CloudBot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 
 

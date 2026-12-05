@@ -16,7 +16,7 @@ In this stream, Frank's shares what was done offline and continue to work on a A
 
 ### Project
 
-All the code for this project is available on GitHub: leaning - https://github.com/FBoucher/leaning
+All the code for this project is available on GitHub: leaning - [https://github.com/FBoucher/leaning](https://github.com/FBoucher/leaning)
 
 ### Raids
 

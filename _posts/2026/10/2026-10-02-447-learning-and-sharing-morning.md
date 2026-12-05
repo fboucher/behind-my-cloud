@@ -20,7 +20,7 @@ In Stream #447, Frank dives into the latest updates for his 2D6 Dungeon app, sho
 
 ### Project
 
-All the code for this project is available on GitHub: learning - https://github.com/FBoucher/learning
+All the code for this project is available on GitHub: learning - [https://github.com/FBoucher/learning](https://github.com/FBoucher/learning)
 
 ### Game Results
 

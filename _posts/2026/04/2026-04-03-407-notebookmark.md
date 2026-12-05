@@ -20,7 +20,7 @@ We wrapped up Notebookmark v1.1.3, shipping fixes for duplicate tags and code co
 
 ### Project
 
-All the code for this project is available on GitHub: notebookmark - https://github.com/FBoucher/notebookmark
+All the code for this project is available on GitHub: notebookmark - [https://github.com/FBoucher/notebookmark](https://github.com/FBoucher/notebookmark)
 
 ### ToDos
 

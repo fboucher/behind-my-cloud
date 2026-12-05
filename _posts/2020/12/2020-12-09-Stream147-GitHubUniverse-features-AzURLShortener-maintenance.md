@@ -29,7 +29,7 @@ In this live stream session, Frank is trying some of the new features announced 
 
 ## Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ## TodDos
 

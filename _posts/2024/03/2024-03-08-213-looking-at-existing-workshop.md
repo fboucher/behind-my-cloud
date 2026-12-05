@@ -16,7 +16,7 @@ In this stream, we looked at many different existing workshops and tried to see 
 <br/><!--more-->
 ### Project
 
-All the code for this project is available on GitHub: learning - https://github.com/FBoucher/learning
+All the code for this project is available on GitHub: learning - [https://github.com/FBoucher/learning](https://github.com/FBoucher/learning)
 
 ### Game Results
 
