@@ -432,3 +432,127 @@ ul.navbar li.active a, ul.navbar li a:hover {
     right: 0 !important;
     margin-top: 20px;
 }
+
+/* --- PROJECTS PAGE STYLING (Theme-Aware) --- */
+.project-toc {
+    columns: 2;
+    column-gap: 24px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 640px) {
+    .project-toc {
+        columns: 1;
+    }
+}
+
+.project-toc li {
+    break-inside: avoid;
+    margin-bottom: 4px;
+}
+
+.project-section {
+    margin: 24px 0;
+}
+
+.project-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.project-header h3 {
+    margin: 0;
+}
+
+.project-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-main);
+}
+
+.project-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    font-size: 0.78em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background: transparent;
+}
+
+.theme-retro .project-badge {
+    border-width: 2px;
+}
+
+.project-count {
+    font-size: 0.85em;
+    opacity: 0.78;
+    font-family: var(--font-main);
+}
+
+.project-top-link {
+    text-decoration: none;
+    font-size: 1.05em;
+}
+
+.project-image {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    border: var(--border-style);
+    box-shadow: var(--box-shadow);
+    margin: 8px 0;
+}
+
+.project-repo {
+    margin: 8px 0 14px 0;
+    word-break: break-word;
+}
+
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+}
+
+.project-table th {
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--heading-font);
+    font-size: 0.9em;
+    padding: 10px 12px;
+    text-align: left;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.project-table td {
+    padding: 8px 12px;
+    color: var(--text-color);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    border-color: color-mix(in srgb, var(--accent-color) 25%, transparent);
+    vertical-align: top;
+}
+
+.project-table .project-date-col {
+    width: 105px;
+    white-space: nowrap;
+}
+
+.project-table a.post-link {
+    font-family: var(--font-main);
+    font-size: 1em;
+    font-weight: 500;
+}

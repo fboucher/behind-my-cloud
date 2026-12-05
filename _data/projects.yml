@@ -1,0 +1,331 @@
+# Project metadata driving /projects/ (projects.md)
+# Fields:
+#   id:               Anchor ID (preserved for existing bookmarks/links)
+#   name:             Display title
+#   active:           true for actively streamed projects (shown first), false for past/archived
+#   description:      Markdown description of the project
+#   github:           HTTPS URL to the repository or project board (optional)
+#   github_label:     Custom link label (defaults to github URL when omitted)
+#   image:            HTTPS URL to a project cover image (optional)
+#   image_alt:        Descriptive alt text for the cover image (optional)
+#   categories:       List of Jekyll post categories (matched case-insensitively)
+#   include_unmatched: If true, also catches any post whose categories match no other project
+
+# --- Active Projects ---
+
+- id: behind-my-cloud
+  name: Behind my Cloud
+  active: true
+  description: >-
+    This website and live-stream archive, built with Jekyll and hosted on GitHub Pages.
+    Streams covering site improvements, OSS planning, triaging, and reviews.
+  github: https://github.com/FBoucher/behind-my-cloud
+  categories:
+    - behind-my-cloud
+
+- id: NoteBookmark
+  name: Note Bookmark
+  active: true
+  description: >-
+    Note Bookmark is a website to keep track of the things you read. It's a new spin on my
+    reading notes project. The goal is to build it with CI/CD, using Blazor with FluentUI-Blazor,
+    Minimal API, Azure Container Apps, Azure Table Storage, and .NET Aspire when working locally.
+  github: https://github.com/FBoucher/NoteBookmark
+  categories:
+    - notebookmark
+
+- id: azurlshortener
+  name: AzUrlShortener
+  active: true
+  description: >-
+    A simple and budget-friendly URL shortener for anyone. It runs in Azure (Microsoft cloud)
+    in your subscription.
+  github: https://github.com/FBoucher/AzUrlShortener
+  image: https://github.com/FBoucher/stream-projects/raw/main/medias/Url%20Shortener_800.png
+  image_alt: AzUrlShortener cover
+  categories:
+    - azurlshortener
+
+- id: n8n-bdp
+  name: n8n Building Data Platform (BDP)
+  active: true
+  description: >-
+    An n8n full integration for Building Data Platform (BDP) from Schneider Electric.
+  github: https://github.com/fboucher/n8n-bdp
+  categories:
+    - n8n-bdp
+    - n8n-nodes-bdp
+
+- id: 2d6-dungeon-app
+  name: 2D6 Dungeon App
+  active: true
+  description: |
+    [2D6 Dungeon](https://drgames.co.uk/2d6-dungeon-a-classic-dungeon-crawler-solo-player-game/) is a classic style dungeon crawler, print and play, roll and write game designed for solo play. You explore randomly generated dungeon rooms, fight monsters and collect treasure as you gain experience and strive to become a legendary adventurer. Every adventure and dungeon is unique. It was created by DR Games as a paper and dice game.
+
+    This project is a digital version of the game, with the creator's approval. It's a web application that allows you to play the game on your computer or mobile device. It's a work in progress, improved iteratively at each pass.
+  github: https://github.com/FBoucher/2d6-dungeon-app
+  image: https://raw.githubusercontent.com/FBoucher/2d6-dungeon-app/main/medias/logos/logo-with-name.png
+  image_alt: 2D6 Dungeon App logo
+  categories:
+    - 2d6-dungeon-app
+
+- id: chatacombs
+  name: chatacombs
+  active: true
+  description: >-
+    A weekend project — a chat-based dungeon crawler game built with AI. The idea came as I was
+    exploring different side activities the audience could do while watching the live stream:
+    Chat + catacombs ==> chatacombs!
+  github: https://github.com/FBoucher/chatacombs
+  categories:
+    - chatacombs
+
+- id: learning
+  name: Learning
+  active: true
+  description: >-
+    Sometimes there is no real project — it's about an experiment or learning new technologies.
+    Here are those streams grouped together.
+  categories:
+    - learning
+
+- id: kanban-dmz
+  name: Kanban DMZ
+  active: true
+  description: >-
+    A secure, visual project board featuring public and private visibility zones (DMZ),
+    configurable columns, card categories, and built-in OIDC authentication.
+  github: https://github.com/fboucher/kanban-dmz
+  image: https://github.com/fboucher/kanban-dmz/raw/main/docs/images/kanban-dmz_board.png
+  image_alt: Kanban DMZ board
+  categories:
+    - kanban-dmz
+
+- id: n8n-nodes-reka
+  name: n8n Nodes Reka
+  active: true
+  description: >-
+    Custom n8n nodes to use Reka's AI in our workflows.
+  github: https://github.com/fboucher/n8n-nodes-reka
+  categories:
+    - n8n-nodes-reka
+
+- id: maintenance
+  name: OSS Maintenance
+  active: true
+  description: >-
+    Streams when we work on making the streams and repositories better: setting up tools,
+    boards, overlays, and repo cleanup.
+  github: https://github.com/users/FBoucher/projects/15/
+  github_label: OSS Maintenance Boards
+  categories:
+    - maintenance
+    - github
+    - stream
+
+- id: local-ai-search
+  name: Local AI Search
+  active: true
+  description: >-
+    A project to manage media (images & videos) locally using AI.
+  github: https://github.com/fboucher/local-ai-search
+  categories:
+    - local-ai-search
+
+- id: my-gpx-activities
+  name: My GPX Activities
+  active: true
+  description: >-
+    A personal GPX website to visualize your outdoor activities.
+  github: https://github.com/fboucher/my-gpx-activities
+  categories:
+    - my-gpx-activities
+
+# --- Past Projects ---
+
+- id: reka-sdk-dotnet
+  name: Reka.SDK for .NET
+  active: false
+  description: >-
+    Official .NET SDK for integrating Reka AI APIs into your .NET applications.
+  github: https://github.com/reka-ai/reka-sdk-dotnet
+  categories:
+    - reka-sdk-dotnet
+
+- id: frame-fisher
+  name: Frame Fisher
+  active: false
+  description: >-
+    App that searches across multiple videos using AI.
+  github: https://github.com/fboucher/frame-fisher
+  categories:
+    - frame-fisher
+
+- id: check-in-doc-mcp
+  name: CheckInDoc MCP
+  active: false
+  description: >-
+    CheckInDoc MCP is an MCP server to check and search specific documentation websites that YOU
+    set in configuration, using Reka AI Research. It can be used by developers to search only the
+    documentation they prefer instead of the entire web, or hosted by enterprises for their own
+    documentation.
+  github: https://github.com/FBoucher/check-in-doc-mcp
+  categories:
+    - check-in-doc-mcp
+
+- id: readingnotes
+  name: Reading Notes
+  active: false
+  description: >-
+    A solution to get online blog posts cleaned and sent to your eReader, collect your notes,
+    and generate a ReadingNotes blog post with all the notes you took about those articles.
+  github: https://github.com/fboucher/readingnotes
+  image: https://raw.githubusercontent.com/FBoucher/ReadingNotes/master/module-pre-reading/medias/GettingPostToEReader.png
+  image_alt: Schema of the Reading Notes pre-reading flow
+  categories:
+    - readingnotes
+
+- id: tinyblazoradmin
+  name: TinyBlazorAdmin
+  active: false
+  description: >-
+    Admin tools for Azure Url Shortener using a Blazor Single Page Application (WebAssembly).
+  github: https://github.com/FBoucher/TinyBlazorAdmin
+  image: https://github.com/FBoucher/TinyBlazorAdmin/raw/main/medias/TinyBlazorAdmin.png
+  image_alt: TinyBlazorAdmin cover
+  categories:
+    - tinyblazoradmin
+
+- id: cloudbot
+  name: CloudBot
+  active: false
+  description: >-
+    Simple Twitch chatbot for Twitch Stream, built with Comfy.JS. First, it was a pretext to learn
+    (or refresh) my JavaScript knowledge, but it quickly became fun to add more and more features
+    to it. Have a look, customize it, make suggestions... this is pure fun. :)
+  github: https://github.com/FBoucher/CloudBot
+  image: https://github.com/FBoucher/CloudBot/raw/main/medias/cloudbot_logo.png
+  image_alt: CloudBot logo
+  categories:
+    - cloudbot
+
+- id: triavia
+  name: Triavia the Trivia game
+  active: false
+  description: >-
+    A trivia game to play with the viewers while streaming.
+  github: https://github.com/FBoucher/triavia
+  categories:
+    - triavia
+    - trivia
+
+- id: not-a-dog-workshop
+  name: Not-a-Dog-Workshop
+  active: false
+  description: >-
+    This workshop is for beginners who would like to learn more about the cloud and try some
+    available services. Today artificial intelligence (AI) can benefit a lot of our applications
+    and most of the time it's easier than we think to implement it.
+  github: https://github.com/FBoucher/Not-a-Dog-Workshop
+  image: https://github.com/FBoucher/Not-a-Dog-Workshop/raw/master/medias/workshopHeader.png
+  image_alt: Not-a-Dog-Workshop header
+  categories:
+    - not-a-dog-workshop
+    - not-a-dog-worksho
+
+- id: az-subscription-cleaner
+  name: Az Subscription Cleaner
+  active: false
+  description: |
+    The simple way to keep your Azure Subscription "clean". This runs on a schedule and automatically deletes all "expired" resources inside your Azure Subscription, and nothing else.
+
+    A resource is "expired" when it has a tag `expireOn` older than the current date.
+  github: https://github.com/FBoucher/AzSubscriptionCleaner
+  image: https://raw.githubusercontent.com/FBoucher/AzSubscriptionCleaner/main/medias/AzSubscriptionCleaner.png
+  image_alt: Az Subscription Cleaner cover
+  categories:
+    - az-subscription-cleaner
+    - azsubscriptioncleaner
+
+- id: azunzipeverything
+  name: AzUnzipEverything
+  active: false
+  description: |
+    A simple Azure Function to unzip files from a blob storage container to another one.
+
+    The following features are supported:
+    1. Supported archive types: `.zip`, `.rar` (*implemented using the [sharpcompress](https://github.com/adamhathcock/sharpcompress) library*)
+    2. Password-protected zip files (*provisions an Azure Key Vault instance for storing the zip archive password used during unzipping*)
+  github: https://github.com/FBoucher/AzUnzipEverything
+  categories:
+    - azunzipeverything
+
+- id: azvideoconverter
+  name: Azure-Automatic-Video-Converter
+  active: false
+  description: >-
+    An automatic video converter using Azure Media Services (AMS) with Azure Functions & Azure Logic
+    Apps, running in the cloud.
+  github: https://github.com/FBoucher/Azure-Automatic-Video-Converter
+  categories:
+    - azvideoconverter
+
+- id: blind2021
+  name: Blind2021 (aka Project Dover)
+  active: false
+  description: >-
+    Text-based adventure game, in a near future where you and your glasses companion are exploring
+    your environment. Based on ProjectDover, using AI to simplify commands (talk like a human, AI
+    translates to game commands).
+  github: https://github.com/FBoucher/ProjectDover
+  image: https://github.com/FBoucher/ProjectDover/raw/master/medias/Text-Based-Game_800.png
+  image_alt: Blind2021 cover
+  categories:
+    - blind2021
+
+- id: use-r-vote
+  name: Use-R-Vote (aka outspoken)
+  active: false
+  description: >-
+    An online request/idea voting platform managed by the community. You pitch your idea, the
+    community votes on it, and the most popular gets picked.
+  github: https://github.com/FBoucher/use-r-vote
+  image: https://raw.githubusercontent.com/FBoucher/use-r-vote/master/medias/user-r-vote_800.png
+  image_alt: Use-R-Vote cover
+  categories:
+    - use-r-vote
+
+- id: azpics
+  name: AzPics
+  active: false
+  description: >-
+    AzPics is a simple solution to manage your pictures and images. It leverages multiple Azure
+    services and demonstrates best practices in Azure.
+  github: https://github.com/FBoucher/AzPics
+  categories:
+    - azpics
+
+- id: myclippings-parser
+  name: MyClippings-Parser
+  active: false
+  description: |
+    As simple as it could be, a .NET Core parser for the Amazon Kindle's "My Clippings.txt" file. The current version supports the Kindle Paperwhite.
+
+    Transforming the flat file into an array of JSON objects.
+  github: https://github.com/FBoucher/MyClippings-Parser
+  categories:
+    - myclippings-parser
+
+- id: other-experiments
+  name: Other / Experiments
+  active: false
+  description: >-
+    Short-lived projects, one-off utilities, and experiments built live on stream
+    (including Ado2Planner, azResourcesBackup, azYouTubeStats, BogusToolkit, and commit-to-memory).
+  categories:
+    - ado2planner
+    - azresourcesbackup
+    - azyoutubestats
+    - bogustoolkit
+    - commit-to-memory
+  include_unmatched: true
