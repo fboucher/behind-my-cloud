@@ -1,14 +1,10 @@
 {%- assign post_categories = page.categories -%}
 {%- if post_categories and post_categories.size > 0 -%}
   {%- assign seen_anchors = "|" -%}
-  <div class="post-projects" aria-label="Stream project">
-    {%- for cat in post_categories -%}
-      {%- assign cat_lower = cat | downcase | strip -%}
-      {%- assign proj_anchor = "" -%}
-      {%- assign proj_name = "" -%}
-      {%- assign proj_repo = "" -%}
-
-      {%- if site.data.projects -%}
+  {%- capture project_badges -%}
+    {%- if site.data.projects -%}
+      {%- for cat in post_categories -%}
+        {%- assign cat_lower = cat | downcase | strip -%}
         {%- for p in site.data.projects -%}
           {%- assign p_id = p.id | default: p.slug -%}
           {%- assign p_id_lower = p_id | downcase -%}
@@ -25,170 +21,65 @@
             {%- endfor -%}
           {%- endif -%}
           {%- if matched -%}
-            {%- assign proj_anchor = p_id | default: cat -%}
-            {%- assign proj_name = p.name | default: p.title | default: cat -%}
-            {%- assign proj_repo = p.github | default: p.repo | default: p.github_url -%}
-            {%- if proj_repo == nil or proj_repo == "" -%}
-              {%- if p.url contains "github.com" -%}
-                {%- assign proj_repo = p.url -%}
+            {%- assign anchor_token = "|" | append: p_id | append: "|" -%}
+            {%- unless seen_anchors contains anchor_token -%}
+              {%- assign seen_anchors = seen_anchors | append: p_id | append: "|" -%}
+              <span class="post-project-group">
+                <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: p_id | relative_url }}">
+                  <span class="post-badge-label">Project:</span> {{ p.name | default: p.title | default: cat | escape }}
+                </a>
+                {%- assign proj_repo = p.github | default: p.repo | default: p.github_url -%}
+                {%- if proj_repo and proj_repo != "" -%}
+                  <a class="post-badge post-badge-repo" href="{{ proj_repo | replace: 'http://', 'https://' }}" target="_blank" rel="noopener noreferrer">
+                    GitHub <span aria-hidden="true">&#8599;</span>
+                  </a>
+                {%- endif -%}
+              </span>
+            {%- endunless -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+
+      {%- if seen_anchors == "|" -%}
+        {%- for p in site.data.projects -%}
+          {%- if p.include_unmatched -%}
+            {%- assign p_id = p.id | default: p.slug -%}
+            {%- assign seen_anchors = seen_anchors | append: p_id | append: "|" -%}
+            <span class="post-project-group">
+              <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: p_id | relative_url }}">
+                <span class="post-badge-label">Project:</span> {{ p.name | default: p.title | escape }}
+              </a>
+              {%- assign proj_repo = p.github | default: p.repo | default: p.github_url -%}
+              {%- if proj_repo and proj_repo != "" -%}
+                <a class="post-badge post-badge-repo" href="{{ proj_repo | replace: 'http://', 'https://' }}" target="_blank" rel="noopener noreferrer">
+                  GitHub <span aria-hidden="true">&#8599;</span>
+                </a>
               {%- endif -%}
-            {%- endif -%}
+            </span>
             {%- break -%}
           {%- endif -%}
         {%- endfor -%}
       {%- endif -%}
+    {%- endif -%}
 
-      {%- if proj_anchor == "" -%}
-        {%- case cat_lower -%}
-          {%- when "2d6-dungeon-app" -%}
-            {%- assign proj_anchor = "2d6-dungeon-app" -%}
-            {%- assign proj_name = "2D6 Dungeon App" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/2d6-dungeon-app" -%}
-          {%- when "azunzipeverything" -%}
-            {%- assign proj_anchor = "azunzipeverything" -%}
-            {%- assign proj_name = "AzUnzipEverything" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/AzUnzipEverything" -%}
-          {%- when "azpics" -%}
-            {%- assign proj_anchor = "azpics" -%}
-            {%- assign proj_name = "AzPics" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/AzPics" -%}
-          {%- when "azvideoconverter" -%}
-            {%- assign proj_anchor = "azvideoconverter" -%}
-            {%- assign proj_name = "Azure-Automatic-Video-Converter" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/Azure-Automatic-Video-Converter" -%}
-          {%- when "azurlshortener" -%}
-            {%- assign proj_anchor = "azurlshortener" -%}
-            {%- assign proj_name = "AzUrlShortener" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/AzUrlShortener" -%}
-          {%- when "az-subscription-cleaner", "azsubscriptioncleaner" -%}
-            {%- assign proj_anchor = "az-subscription-cleaner" -%}
-            {%- assign proj_name = "Az Subscription Cleaner" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/AzSubscriptionCleaner" -%}
-          {%- when "blind2021" -%}
-            {%- assign proj_anchor = "blind2021" -%}
-            {%- assign proj_name = "Blind2021 (aka Project Dover)" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/ProjectDover" -%}
-          {%- when "chatacombs" -%}
-            {%- assign proj_anchor = "chatacombs" -%}
-            {%- assign proj_name = "chatacombs" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/chatacombs" -%}
-          {%- when "check-in-doc-mcp" -%}
-            {%- assign proj_anchor = "check-in-doc-mcp" -%}
-            {%- assign proj_name = "CheckInDoc MCP" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/check-in-doc-mcp" -%}
-          {%- when "cloudbot" -%}
-            {%- assign proj_anchor = "cloudbot" -%}
-            {%- assign proj_name = "CloudBot" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/CloudBot" -%}
-          {%- when "frame-fisher" -%}
-            {%- assign proj_anchor = "frame-fisher" -%}
-            {%- assign proj_name = "Frame Fisher" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/frame-fisher" -%}
-          {%- when "kanban-dmz" -%}
-            {%- assign proj_anchor = "kanban-dmz" -%}
-            {%- assign proj_name = "Kanban DMZ" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/kanban-dmz" -%}
-          {%- when "learning" -%}
-            {%- assign proj_anchor = "learning" -%}
-            {%- assign proj_name = "Learning" -%}
-            {%- assign proj_repo = "" -%}
-          {%- when "local-ai-search" -%}
-            {%- assign proj_anchor = "local-ai-search" -%}
-            {%- assign proj_name = "Local AI Search" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/local-ai-search" -%}
-          {%- when "maintenance" -%}
-            {%- assign proj_anchor = "maintenance" -%}
-            {%- assign proj_name = "OSS Maintenance" -%}
-            {%- assign proj_repo = "https://github.com/users/FBoucher/projects/15/" -%}
-          {%- when "myclippings-parser" -%}
-            {%- assign proj_anchor = "myclippings-parser" -%}
-            {%- assign proj_name = "MyClippings-Parser" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/MyClippings-Parser" -%}
-          {%- when "my-gpx-activities" -%}
-            {%- assign proj_anchor = "my-gpx-activities" -%}
-            {%- assign proj_name = "my GPX Activities" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/my-gpx-activities" -%}
-          {%- when "n8n-bdp", "n8n-nodes-bdp" -%}
-            {%- assign proj_anchor = "n8n-bdp" -%}
-            {%- assign proj_name = "n8n bdp" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/n8n-nodes-bdp" -%}
-          {%- when "n8n-nodes-reka" -%}
-            {%- assign proj_anchor = "n8n-nodes-reka" -%}
-            {%- assign proj_name = "n8n Nodes Reka" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/n8n-nodes-reka" -%}
-          {%- when "notebookmark" -%}
-            {%- assign proj_anchor = "NoteBookmark" -%}
-            {%- assign proj_name = "Note Bookmark" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/NoteBookmark" -%}
-          {%- when "not-a-dog-workshop", "not-a-dog-worksho" -%}
-            {%- assign proj_anchor = "not-a-dog-workshop" -%}
-            {%- assign proj_name = "Not-a-Dog-Workshop" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/Not-a-Dog-Workshop" -%}
-          {%- when "readingnotes" -%}
-            {%- assign proj_anchor = "readingnotes" -%}
-            {%- assign proj_name = "Reading Notes" -%}
-            {%- assign proj_repo = "https://github.com/fboucher/readingnotes" -%}
-          {%- when "reka-sdk-dotnet" -%}
-            {%- assign proj_anchor = "reka-sdk-dotnet" -%}
-            {%- assign proj_name = "Reka.SDK for .NET" -%}
-            {%- assign proj_repo = "https://github.com/reka-ai/reka-sdk-dotnet" -%}
-          {%- when "tinyblazoradmin" -%}
-            {%- assign proj_anchor = "tinyblazoradmin" -%}
-            {%- assign proj_name = "TinyBlazorAdmin" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/TinyBlazorAdmin" -%}
-          {%- when "triavia", "trivia" -%}
-            {%- assign proj_anchor = "triavia" -%}
-            {%- assign proj_name = "Triavia the Trivia game" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/triavia" -%}
-          {%- when "use-r-vote" -%}
-            {%- assign proj_anchor = "use-r-vote" -%}
-            {%- assign proj_name = "Use-R-Vote (aka outspoken)" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/use-r-vote" -%}
-          {%- when "behind-my-cloud" -%}
-            {%- assign proj_anchor = "behind-my-cloud" -%}
-            {%- assign proj_name = "behind-my-cloud" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/behind-my-cloud" -%}
-          {%- when "ado2planner" -%}
-            {%- assign proj_anchor = "ado2planner" -%}
-            {%- assign proj_name = "Ado2Planner" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/Ado2Planner" -%}
-          {%- when "azresourcesbackup" -%}
-            {%- assign proj_anchor = "azresourcesbackup" -%}
-            {%- assign proj_name = "azResourcesBackup" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/azResourcesBackup" -%}
-          {%- when "azyoutubestats" -%}
-            {%- assign proj_anchor = "azyoutubestats" -%}
-            {%- assign proj_name = "azYouTubeStats" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/azYouTubeStats" -%}
-          {%- when "bogustoolkit" -%}
-            {%- assign proj_anchor = "bogustoolkit" -%}
-            {%- assign proj_name = "BogusToolkit" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/Bogus.Toolkit" -%}
-          {%- when "commit-to-memory" -%}
-            {%- assign proj_anchor = "commit-to-memory" -%}
-            {%- assign proj_name = "commit-to-memory" -%}
-            {%- assign proj_repo = "https://github.com/FBoucher/commit-to-memory" -%}
-          {%- else -%}
-            {%- assign proj_anchor = cat | slugify -%}
-            {%- assign proj_name = cat -%}
-            {%- assign proj_repo = "" -%}
-        {%- endcase -%}
-      {%- endif -%}
-
-      {%- assign anchor_token = "|" | append: proj_anchor | append: "|" -%}
-      {%- unless seen_anchors contains anchor_token -%}
-        {%- assign seen_anchors = seen_anchors | append: proj_anchor | append: "|" -%}
-        <span class="post-project-group">
-          <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: proj_anchor | relative_url }}">
-            <span class="post-badge-label">Project:</span> {{ proj_name }}
-          </a>
-          {%- if proj_repo and proj_repo != "" -%}
-            <a class="post-badge post-badge-repo" href="{{ proj_repo | replace: 'http://', 'https://' }}" target="_blank" rel="noopener noreferrer">
-              GitHub <span aria-hidden="true">&#8599;</span>
+    {%- if seen_anchors == "|" -%}
+      {%- for cat in post_categories -%}
+        {%- assign proj_anchor = cat | slugify -%}
+        {%- assign anchor_token = "|" | append: proj_anchor | append: "|" -%}
+        {%- unless seen_anchors contains anchor_token -%}
+          {%- assign seen_anchors = seen_anchors | append: proj_anchor | append: "|" -%}
+          <span class="post-project-group">
+            <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: proj_anchor | relative_url }}">
+              <span class="post-badge-label">Project:</span> {{ cat | escape }}
             </a>
-          {%- endif -%}
-        </span>
-      {%- endunless -%}
-    {%- endfor -%}
-  </div>
+          </span>
+        {%- endunless -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  {%- assign project_badges = project_badges | strip -%}
+  {%- if project_badges != "" -%}
+  <div class="post-projects" aria-label="Stream project">{{ project_badges }}</div>
+  {%- endif -%}
 {%- endif -%}

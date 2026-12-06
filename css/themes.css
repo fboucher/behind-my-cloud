@@ -433,6 +433,234 @@ ul.navbar li.active a, ul.navbar li a:hover {
     margin-top: 20px;
 }
 
+/* --- YOUTUBE CLICK-TO-LOAD FACADE --- */
+.yt-facade {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    aspect-ratio: 16 / 9;
+    margin: 15px auto;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #000;
+    border: var(--border-style);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.yt-facade-button,
+.yt-facade iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.yt-facade-button {
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* Reset the Slate theme's framed images; cover crops hqdefault's black bars */
+.yt-facade-button img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    object-fit: cover;
+}
+
+.yt-facade-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 68px;
+    height: 48px;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s;
+}
+
+.yt-facade-play rect {
+    fill: var(--accent-color);
+    stroke: #fff;
+    stroke-width: 2px;
+}
+
+/* Dark glyph outline keeps the triangle readable on light accent colours */
+.yt-facade-play path {
+    fill: #fff;
+    stroke: #000;
+    stroke-width: 1.5px;
+}
+
+.yt-facade-button:hover .yt-facade-play,
+.yt-facade-button:focus-visible .yt-facade-play {
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+/* Drawn inside the frame so overflow: hidden doesn't clip it */
+.yt-facade-button:focus-visible {
+    outline: none;
+}
+
+.yt-facade-button:focus-visible::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border: 4px solid var(--accent-color);
+    box-shadow: inset 0 0 0 2px #fff;
+    border-radius: var(--border-radius);
+}
+
+/* Fallback for RSS readers and visitors without JavaScript */
+.yt-facade-link {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px;
+    text-align: center;
+    background: var(--card-bg);
+}
+
+.yt-js .yt-facade-link {
+    display: none;
+}
+
+/* --- PROJECTS PAGE STYLING (Theme-Aware) --- */
+.project-toc {
+    columns: 2;
+    column-gap: 24px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 640px) {
+    .project-toc {
+        columns: 1;
+    }
+}
+
+.project-toc li {
+    break-inside: avoid;
+    margin-bottom: 4px;
+}
+
+.project-section {
+    margin: 24px 0;
+}
+
+.project-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.project-header h3 {
+    margin: 0;
+}
+
+.project-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-main);
+}
+
+.project-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    font-size: 0.78em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background: transparent;
+}
+
+.theme-retro .project-badge {
+    border-width: 2px;
+}
+
+.project-count {
+    font-size: 0.85em;
+    opacity: 0.78;
+    font-family: var(--font-main);
+}
+
+.project-top-link {
+    text-decoration: none;
+    font-size: 1.05em;
+}
+
+.project-image {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    border: var(--border-style);
+    box-shadow: var(--box-shadow);
+    margin: 8px 0;
+}
+
+.project-repo {
+    margin: 8px 0 14px 0;
+    word-break: break-word;
+}
+
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+}
+
+.project-table th {
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--heading-font);
+    font-size: 0.9em;
+    padding: 10px 12px;
+    text-align: left;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.project-table td {
+    padding: 8px 12px;
+    color: var(--text-color);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    border-color: color-mix(in srgb, var(--accent-color) 25%, transparent);
+    vertical-align: top;
+}
+
+.project-table .project-date-col {
+    width: 105px;
+    white-space: nowrap;
+}
+
+.project-table a.post-link {
+    font-family: var(--font-main);
+    font-size: 1em;
+    font-weight: 500;
+}
+
 /* --- POST PROJECT & REPO BADGES --- */
 .post-projects {
     display: flex;
