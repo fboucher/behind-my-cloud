@@ -31,6 +31,7 @@
 /* Cloudy Navbar Fix */
 .theme-cloudy ul.navbar {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-end;
     gap: 10px;
     border: none;
@@ -42,6 +43,23 @@
     padding: 8px 20px !important;
     background: rgba(0, 119, 255, 0.1);
     transition: all 0.2s;
+}
+
+.theme-cloudy.mode-light #header_wrap #project_title,
+.theme-cloudy.mode-light #header_wrap #project_tagline {
+    color: #ffffff !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25) !important;
+}
+
+.theme-cloudy.mode-light ul.navbar li a {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.18);
+}
+
+.theme-cloudy.mode-light ul.navbar li.active a,
+.theme-cloudy.mode-light ul.navbar li a:hover {
+    background-color: #ffffff !important;
+    color: #0055cc !important;
 }
 
 .theme-cloudy.mode-dark ul.navbar li a {
@@ -183,9 +201,16 @@
 }
 
 /* Improving layout flow */
+html {
+    background-color: var(--bg-color);
+}
+
 .inner {
+    width: 100%;
+    min-width: 0;
     max-width: 900px;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 #header_wrap .inner {
@@ -196,6 +221,7 @@
 
 #project_title, #project_tagline {
     width: calc(100% - 100px);
+    overflow-wrap: break-word;
 }
 
 /* Post List Styling */
@@ -228,6 +254,10 @@
 
 /* Pagination */
 .pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
     margin: 40px 0;
     text-align: center;
     font-family: var(--heading-font);
@@ -235,7 +265,7 @@
 
 .pagination a, .pagination span {
     padding: 10px 15px;
-    margin: 0 5px;
+    margin: 0;
     border: var(--border-style);
     border-radius: var(--border-radius);
     background: var(--card-bg);
@@ -268,6 +298,12 @@ body {
     border-top: var(--border-style);
 }
 
+#main_content_wrap {
+    background: transparent !important;
+    border-top: none !important;
+    border-bottom: none !important;
+}
+
 #main_content {
     background: var(--card-bg);
     backdrop-filter: var(--glass-blur);
@@ -276,6 +312,24 @@ body {
     box-shadow: var(--box-shadow);
     border: var(--border-style);
     margin-top: 20px;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+#main_content img,
+#main_content iframe {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#main_content img {
+    height: auto;
+}
+
+#main_content pre {
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
 }
 
 .mode-dark #main_content {
@@ -300,8 +354,8 @@ a:hover {
 /* --- THEME SWITCHER UI --- */
 #theme-panel {
     position: fixed;
-    top: 20px;
-    right: 20px;
+    bottom: 20px;
+    left: 20px;
     z-index: 9999;
 }
 
@@ -310,6 +364,8 @@ a:hover {
     color: white;
     width: 45px;
     height: 45px;
+    padding: 0;
+    border: none;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -317,6 +373,7 @@ a:hover {
     cursor: pointer;
     box-shadow: 0 4px 15px rgba(0,0,0,0.3);
     font-size: 24px;
+    line-height: 1;
     transition: transform 0.2s, background-color 0.2s;
 }
 
@@ -324,11 +381,17 @@ a:hover {
     transform: scale(1.1);
 }
 
+.panel-toggle:focus-visible,
+.panel-content button:focus-visible {
+    outline: 3px solid var(--text-color);
+    outline-offset: 2px;
+}
+
 .panel-content {
     display: none; /* Controlled by JS class 'active' */
     position: absolute;
-    top: 55px;
-    right: 0;
+    bottom: 55px;
+    left: 0;
     background: var(--card-bg);
     backdrop-filter: blur(20px);
     border: 2px solid var(--accent-color);
@@ -364,9 +427,17 @@ a:hover {
     transition: all 0.2s;
 }
 
-.panel-content button:hover {
+.panel-content button:hover,
+.panel-content button[aria-pressed="true"] {
     background: var(--accent-color);
     color: white;
+}
+
+.theme-retro .panel-content button:hover,
+.theme-retro .panel-content button[aria-pressed="true"],
+.theme-terminal.mode-dark .panel-content button:hover,
+.theme-terminal.mode-dark .panel-content button[aria-pressed="true"] {
+    color: #000000;
 }
 
 /* Retro specific button feel */
@@ -380,8 +451,11 @@ ul.navbar {
     background-color: transparent !important;
     border: none !important;
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-end;
+    gap: 8px;
     margin-top: 10px;
+    padding: 0;
     overflow: visible !important;
 }
 
@@ -410,6 +484,13 @@ ul.navbar li.active a, ul.navbar li a:hover {
     color: #fff !important;
 }
 
+.theme-retro ul.navbar li.active a,
+.theme-retro ul.navbar li a:hover,
+.theme-terminal.mode-dark ul.navbar li.active a,
+.theme-terminal.mode-dark ul.navbar li a:hover {
+    color: #000000 !important;
+}
+
 /* Theme specific Navbar tweaks */
 .theme-retro ul.navbar li a {
     border: 2px solid transparent;
@@ -427,7 +508,8 @@ ul.navbar li.active a, ul.navbar li a:hover {
 
 #theNavbar {
     position: relative !important;
-    width: auto !important;
+    width: 100% !important;
+    height: auto !important;
     bottom: 0 !important;
     right: 0 !important;
     margin-top: 20px;
@@ -1228,6 +1310,88 @@ body.theme-terminal.mode-dark .archive-clear-btn:focus-visible {
 
 /* Mobile responsiveness */
 @media (max-width: 640px) {
+    #header_wrap {
+        padding: 16px 0;
+    }
+
+    #header_wrap .inner {
+        padding: 48px 14px 16px;
+        gap: 8px;
+    }
+
+    #mascot-container {
+        float: none;
+        width: 56px;
+        height: 56px;
+        margin-right: 12px;
+    }
+
+    #project_title {
+        width: calc(100% - 76px);
+        font-size: 26px;
+        line-height: 1.2;
+    }
+
+    .theme-retro #project_title {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    #project_tagline {
+        width: 100%;
+        font-size: 16px;
+        margin-top: 4px;
+    }
+
+    .theme-retro #project_tagline {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    #theNavbar {
+        margin-top: 12px;
+    }
+
+    ul.navbar,
+    .theme-cloudy ul.navbar {
+        justify-content: flex-start;
+        gap: 6px;
+    }
+
+    .navbarItem,
+    ul.navbar li a,
+    .theme-cloudy ul.navbar li a {
+        font-size: 0.78em;
+        padding: 7px 11px !important;
+    }
+
+    .theme-retro ul.navbar li a {
+        font-size: 0.65em;
+        padding: 7px 9px !important;
+    }
+
+    #main_content {
+        padding: 16px;
+        margin-top: 12px;
+    }
+
+    .project-table {
+        table-layout: fixed;
+    }
+
+    .project-table .project-date-col {
+        width: 92px;
+    }
+
+    .project-table td {
+        padding: 6px 8px;
+        overflow-wrap: anywhere;
+    }
+
+    .post-list li {
+        padding: 14px;
+    }
+
     .archive-filters {
         grid-template-columns: 1fr;
         padding: 14px;
