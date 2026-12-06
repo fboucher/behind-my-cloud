@@ -923,3 +923,318 @@ body.theme-terminal.mode-dark .post-nav-link:focus-visible {
     opacity: 0.5;
     user-select: none;
 }
+
+/* --- ARCHIVE SEARCH & FILTER BAR --- */
+.archive-search-wrap {
+    margin: 20px 0 24px 0;
+}
+
+.archive-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.25fr) minmax(0, 0.85fr) auto;
+    gap: 12px;
+    align-items: end;
+    padding: 16px;
+    background: var(--card-bg);
+    border: var(--border-style);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    box-sizing: border-box;
+}
+
+.archive-filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.archive-filter-field label {
+    font-family: var(--heading-font);
+    font-size: 0.78em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-color);
+    opacity: 0.85;
+}
+
+.archive-filters input[type="search"],
+.archive-filters select {
+    width: 100%;
+    padding: 9px 12px;
+    font-family: var(--font-main);
+    font-size: 0.95em;
+    line-height: 1.35;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.archive-filters select option,
+.archive-filters select optgroup {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.archive-filters input[type="search"]::placeholder {
+    color: var(--text-color);
+    opacity: 0.55;
+}
+
+.archive-filters input[type="search"]:focus,
+.archive-filters select:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 1px;
+}
+
+.archive-filter-actions {
+    display: flex;
+    align-items: flex-end;
+}
+
+.archive-clear-btn {
+    padding: 9px 16px;
+    font-family: var(--heading-font);
+    font-size: 0.82em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-color);
+    background: transparent;
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.archive-clear-btn:hover,
+.archive-clear-btn:focus-visible {
+    background: var(--accent-color);
+    color: #ffffff;
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.archive-status {
+    margin: 10px 2px 0 2px;
+    font-size: 0.9em;
+    opacity: 0.8;
+    color: var(--text-color);
+}
+
+/* Filtered results list */
+.archive-result-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.archive-result-item {
+    padding: 16px 18px;
+    background: var(--card-bg);
+    border: var(--border-style);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    transition: transform 0.15s;
+}
+
+.archive-result-item:hover {
+    transform: translateY(-2px);
+}
+
+.archive-result-header {
+    margin-bottom: 6px;
+}
+
+.archive-result-title {
+    font-family: var(--heading-font);
+    font-size: 1.08em;
+    font-weight: 700;
+    line-height: 1.35;
+    text-decoration: none;
+}
+
+.archive-result-title:hover {
+    text-decoration: underline;
+}
+
+.archive-result-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 0.84em;
+}
+
+.archive-result-date {
+    opacity: 0.78;
+    color: var(--text-color);
+    font-family: var(--font-main);
+}
+
+.archive-result-badge {
+    display: inline-block;
+    padding: 2px 9px;
+    font-size: 0.88em;
+    font-weight: 600;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background: transparent;
+}
+
+.archive-result-summary {
+    margin: 0;
+    font-size: 0.94em;
+    line-height: 1.5;
+    color: var(--text-color);
+    opacity: 0.9;
+}
+
+/* Empty state */
+.archive-empty {
+    padding: 28px 20px;
+    text-align: center;
+    background: var(--card-bg);
+    border: var(--border-style);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.archive-empty-title {
+    margin: 0 0 6px 0;
+    font-family: var(--heading-font);
+    font-size: 1.05em;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.archive-empty-hint {
+    margin: 0 0 16px 0;
+    font-size: 0.92em;
+    opacity: 0.8;
+    color: var(--text-color);
+}
+
+/* Cloudy theme overrides */
+.theme-cloudy .archive-filters,
+.theme-cloudy .archive-result-item,
+.theme-cloudy .archive-empty {
+    border: 1px solid rgba(0, 119, 255, 0.22);
+    background: rgba(0, 119, 255, 0.05);
+    box-shadow: 0 4px 14px rgba(31, 38, 135, 0.08);
+}
+
+.theme-cloudy .archive-filters input[type="search"],
+.theme-cloudy .archive-filters select {
+    border: 1px solid rgba(0, 119, 255, 0.32);
+    border-radius: 10px;
+}
+
+.theme-cloudy .archive-clear-btn,
+.theme-cloudy .archive-result-badge {
+    border-radius: 20px;
+    background: rgba(0, 119, 255, 0.1);
+    border-color: rgba(0, 119, 255, 0.35);
+}
+
+.theme-cloudy.mode-dark .archive-filters,
+.theme-cloudy.mode-dark .archive-result-item,
+.theme-cloudy.mode-dark .archive-empty {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(0, 119, 255, 0.35);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.theme-cloudy.mode-dark .archive-filters {
+    color-scheme: dark;
+}
+
+.theme-cloudy.mode-dark .archive-clear-btn,
+.theme-cloudy.mode-dark .archive-result-badge {
+    background: rgba(0, 119, 255, 0.16);
+    border-color: rgba(0, 119, 255, 0.5);
+}
+
+/* Retro theme overrides */
+.theme-retro .archive-filters {
+    color-scheme: dark;
+}
+
+.theme-retro .archive-filter-field label {
+    font-size: 0.65em;
+    line-height: 1.5;
+}
+
+.theme-retro .archive-filters input[type="search"],
+.theme-retro .archive-filters select {
+    border: 2px solid var(--accent-color);
+    font-size: 1.1em;
+}
+
+.theme-retro .archive-clear-btn {
+    border: 2px solid var(--accent-color);
+    box-shadow: 3px 3px 0 #000;
+    font-size: 0.65em;
+    line-height: 1.6;
+}
+
+.theme-retro .archive-result-title {
+    font-size: 0.85em;
+    line-height: 1.55;
+}
+
+.theme-retro .archive-result-badge {
+    border-width: 2px;
+    text-transform: uppercase;
+}
+
+.theme-retro .archive-empty-title {
+    font-size: 0.85em;
+    line-height: 1.55;
+}
+
+/* Terminal theme overrides */
+.theme-terminal.mode-dark .archive-filters {
+    color-scheme: dark;
+}
+
+.theme-terminal .archive-filters input[type="search"],
+.theme-terminal .archive-filters select {
+    border: 1px solid var(--accent-color);
+    font-size: 0.88em;
+}
+
+.theme-terminal .archive-clear-btn {
+    font-size: 0.8em;
+}
+
+/* High-contrast hover/focus text on bright neon accents */
+body.theme-retro .archive-clear-btn:hover,
+body.theme-retro .archive-clear-btn:focus-visible,
+body.theme-terminal.mode-dark .archive-clear-btn:hover,
+body.theme-terminal.mode-dark .archive-clear-btn:focus-visible {
+    color: #000000;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 640px) {
+    .archive-filters {
+        grid-template-columns: 1fr;
+        padding: 14px;
+    }
+
+    .archive-filter-actions,
+    .archive-clear-btn {
+        width: 100%;
+    }
+}
