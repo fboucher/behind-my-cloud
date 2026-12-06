@@ -19,7 +19,7 @@ This live stream is all about refactoring the Url Shortener (aka AzUrlShortener)
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### Game Results
 

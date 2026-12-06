@@ -43,7 +43,7 @@ In this live stream session, Frank is starting a brand new project: CloudBot. Th
 Project
 -------
 
-All the code for this project is available on GitHub: CloudBot - https://github.com/FBoucher/CloudBot/
+All the code for this project is available on GitHub: CloudBot - [https://github.com/FBoucher/CloudBot/](https://github.com/FBoucher/CloudBot/)
 
 
 

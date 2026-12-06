@@ -20,7 +20,7 @@ On this stream, Frank works on modernizing an Azure Function deployment project.
 
 ### Project
 
-All the code for this project is available on GitHub: maintenance - https://github.com/FBoucher/maintenance
+All the code for this project is available on GitHub: maintenance - [https://github.com/FBoucher/maintenance](https://github.com/FBoucher/maintenance)
 
 ### Game Results
 

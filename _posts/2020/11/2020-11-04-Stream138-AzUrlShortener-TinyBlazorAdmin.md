@@ -23,7 +23,7 @@ In this live stream session, Frank is finalizing the documentation to make sure 
 
 ## Project
 
-All the code for this project is available on GitHub: AzUrlShortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: AzUrlShortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 ## TodDos
 

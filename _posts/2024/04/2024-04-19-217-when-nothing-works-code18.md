@@ -16,7 +16,7 @@ I thought it would be an easy stream. Build a database in a container add anothe
 
 ### Project
 
-All the code for this project is available on GitHub: leaning - https://github.com/FBoucher/leaning
+All the code for this project is available on GitHub: leaning - [https://github.com/FBoucher/leaning](https://github.com/FBoucher/leaning)
 
 ### Raids
 

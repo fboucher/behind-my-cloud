@@ -18,7 +18,7 @@ In this live stream, Frank shares how if finished of camera the work started in 
 
 ### Project
 
-All the code for this project is available on GitHub: NoteBookmark - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub: NoteBookmark - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)
 
 ### Game Results
 

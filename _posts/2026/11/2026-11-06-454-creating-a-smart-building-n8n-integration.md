@@ -20,7 +20,7 @@ In this stream, Frank returns from his travels in Finland to dive back into buil
 
 ### Project
 
-All the code for this project is available on GitHub: n8n-nodes-bdp - https://github.com/FBoucher/n8n-nodes-bdp
+All the code for this project is available on GitHub: n8n-nodes-bdp - [https://github.com/FBoucher/n8n-nodes-bdp](https://github.com/FBoucher/n8n-nodes-bdp)
 
 ### Game Results
 

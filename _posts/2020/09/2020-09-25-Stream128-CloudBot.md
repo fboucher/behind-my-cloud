@@ -30,7 +30,7 @@ In this live stream session, Frank is working on the chatbot. Continuing to lear
 Project
 -------
 
-All the code for this project is available on GitHub: Cloud Bot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: Cloud Bot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 
 ## New Followers

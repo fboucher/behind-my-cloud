@@ -21,7 +21,7 @@ Hey friends! Today we wrestled with keyboards, bikes, and a bit of authenticatio
 
 ### Project
 
-All the code for this project is available on GitHub: notebookmark - https://github.com/FBoucher/notebookmark
+All the code for this project is available on GitHub: notebookmark - [https://github.com/FBoucher/notebookmark](https://github.com/FBoucher/notebookmark)
 
 ### Game Results
 

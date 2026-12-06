@@ -18,7 +18,7 @@ It's been 3 years since we started to work on the ReadingNotes project. It's tim
 <br/><!--more-->
 ### Project
 
-All the code for this project is available on GitHub: readingnotes - https://github.com/FBoucher/readingnotes
+All the code for this project is available on GitHub: readingnotes - [https://github.com/FBoucher/readingnotes](https://github.com/FBoucher/readingnotes)
 
 ### TodDos
 

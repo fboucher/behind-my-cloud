@@ -20,7 +20,7 @@ Spent the stream working on NotebookMark, refactoring the search criteria class 
 
 ### Project
 
-All the code for this project is available on GitHub: NoteBookmark - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub: NoteBookmark - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)
 
 ### Game Results
 

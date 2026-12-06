@@ -20,7 +20,7 @@ In this chill Fun Friday session, Frank continued building out his custom Kanban
 
 ### Project
 
-All the code for this project is available on GitHub: kanban-dmz - https://github.com/FBoucher/kanban-dmz
+All the code for this project is available on GitHub: kanban-dmz - [https://github.com/FBoucher/kanban-dmz](https://github.com/FBoucher/kanban-dmz)
 
 ### Game Results
 

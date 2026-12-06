@@ -8,7 +8,7 @@ categories: tinyblazoradmin
 
 ### Project
 In this live stream, we clean up the UI, and get back to how the application should look. We also start working on the update process for short URLs. 
-All the code for this project is available on GitHub: tinyblazoradmin - https://github.com/FBoucher/tinyblazoradmin
+All the code for this project is available on GitHub: tinyblazoradmin - [https://github.com/FBoucher/tinyblazoradmin](https://github.com/FBoucher/tinyblazoradmin)
 📺 - Twitch archive - stream no.187
 
 ## Replay

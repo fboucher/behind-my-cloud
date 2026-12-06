@@ -18,6 +18,6 @@ IT was a very sunny day and I didn't want to miss it. We started the stream tryi
 
 ### Project
 
-All the code for this project is available on GitHub:  - https://github.com/FBoucher/
+All the code for this project is available on GitHub:  - [https://github.com/FBoucher/](https://github.com/FBoucher/)
 
 

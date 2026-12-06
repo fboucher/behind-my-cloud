@@ -35,7 +35,7 @@ In this live stream session, Frank is adding documentation on GitHub for the pro
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Url Shortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: Azure Url Shortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 
 Goals

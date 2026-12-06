@@ -35,7 +35,7 @@ In this live stream session, Frank is closing some issues or todo for the projec
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Url Shortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: Azure Url Shortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 
 Parachute Game

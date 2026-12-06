@@ -19,7 +19,7 @@ In this live stream session, I'm trying to fix the deployment. THe goal is to ha
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### TodDos
 

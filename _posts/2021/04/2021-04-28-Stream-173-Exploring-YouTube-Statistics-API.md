@@ -20,7 +20,7 @@ In this live stream session, Frank is exploring YouTube Statistics #API. The goa
 
 ## Project
 
-All the code for this project is available on GitHub: azYouTubeStats - https://github.com/FBoucher/azYouTubeStats
+All the code for this project is available on GitHub: azYouTubeStats - [https://github.com/FBoucher/azYouTubeStats](https://github.com/FBoucher/azYouTubeStats)
 
 ### TodDos
 

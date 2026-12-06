@@ -20,7 +20,7 @@ In this stream, we focused on cleaning up the 2D6 Dungeon App by removing compil
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: 2d6-dungeon-app - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Game Results
 

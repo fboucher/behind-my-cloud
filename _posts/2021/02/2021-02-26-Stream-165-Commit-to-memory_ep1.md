@@ -19,7 +19,7 @@ In this live stream session, Frank and Jason share the reason why they decided t
 
 ### Project
 
-All the code for this project is available on GitHub: commit-to-memory - https://github.com/FBoucher/commit-to-memory
+All the code for this project is available on GitHub: commit-to-memory - [https://github.com/FBoucher/commit-to-memory](https://github.com/FBoucher/commit-to-memory)
 
 ### TimeLogs
 

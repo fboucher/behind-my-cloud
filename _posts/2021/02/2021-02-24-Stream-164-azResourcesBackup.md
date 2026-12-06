@@ -19,7 +19,7 @@ In this live stream session, Frank is having a hard time trying to extract the c
 
 ### Project
 
-All the code for this project is available on GitHub: azResourcesBackup - https://github.com/FBoucher/azResourcesBackup
+All the code for this project is available on GitHub: azResourcesBackup - [https://github.com/FBoucher/azResourcesBackup](https://github.com/FBoucher/azResourcesBackup)
 
 ### TimeLogs
 

@@ -20,7 +20,7 @@ Frank hosted a live coding stream where he focused on open source maintenance du
 
 ### Project
 
-All the code for this project is available on GitHub: maintenance - https://github.com/FBoucher/maintenance
+All the code for this project is available on GitHub: maintenance - [https://github.com/FBoucher/maintenance](https://github.com/FBoucher/maintenance)
 
 ### Game Results
 

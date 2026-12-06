@@ -31,7 +31,7 @@ In this live stream session, Frank is continuing to build a virtual Co-Host aka 
 Project
 -------
 
-All the code for this project is available on GitHub: CloudBot https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: CloudBot [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 
 

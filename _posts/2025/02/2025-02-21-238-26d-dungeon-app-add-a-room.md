@@ -19,7 +19,7 @@ Fixing the issue at the end of the wizard dialog when creating a new room here t
 
 ### Project
 
-All the code for this project is available on GitHub: 26d-dungeon-app - https://github.com/FBoucher/26d-dungeon-app
+All the code for this project is available on GitHub: 26d-dungeon-app - [https://github.com/FBoucher/26d-dungeon-app](https://github.com/FBoucher/26d-dungeon-app)
 
 ### TodDos
 

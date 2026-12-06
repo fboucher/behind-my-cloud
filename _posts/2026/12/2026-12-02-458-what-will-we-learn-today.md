@@ -20,7 +20,7 @@ In this stream, Frank navigated the "fried brain" reality of development, troubl
 
 ### Project
 
-All the code for this project is available on GitHub: notebookmark - https://github.com/FBoucher/notebookmark
+All the code for this project is available on GitHub: notebookmark - [https://github.com/FBoucher/notebookmark](https://github.com/FBoucher/notebookmark)
 
 ### Game Results
 

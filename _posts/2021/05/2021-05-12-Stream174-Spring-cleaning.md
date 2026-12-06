@@ -20,7 +20,7 @@ In this live stream session, Frank is discussing how to improve the Url Shortene
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ## Timestamps
 

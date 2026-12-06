@@ -249,7 +249,6 @@ GEM
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
     prism (2.1.0)
-    prism (2.1.0-x86_64-linux-gnu)
     public_suffix (4.0.7)
     racc (1.8.1)
     rb-fsevent (0.11.2)

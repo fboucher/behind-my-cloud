@@ -21,7 +21,7 @@ This stream was dedicated to NotebookMark, the .NET MAUI Android app I'm buildin
 
 ### Project
 
-All the code for this project is available on GitHub: notebookmark - https://github.com/FBoucher/notebookmark
+All the code for this project is available on GitHub: notebookmark - [https://github.com/FBoucher/notebookmark](https://github.com/FBoucher/notebookmark)
 
 ### Game Results
 

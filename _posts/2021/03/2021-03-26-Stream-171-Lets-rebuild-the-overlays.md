@@ -21,7 +21,7 @@ In this live stream session, Frank is fixing something... Yes, while doing some 
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Url Shortener - https://github.com/FBoucher/Cloudbot
+All the code for this project is available on GitHub: Azure Url Shortener - [https://github.com/FBoucher/Cloudbot](https://github.com/FBoucher/Cloudbot)
 
 
 ### TimeLogs

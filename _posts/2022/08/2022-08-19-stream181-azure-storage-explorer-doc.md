@@ -19,7 +19,7 @@ In this live stream session, Frank is reviewing the new GitKraken release v8.8 a
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### TodDos
 

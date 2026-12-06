@@ -18,7 +18,7 @@ In this stream we finally get the room on the map. There a few details to workou
 
 ### Project
 
-All the code for this project is available on GitHub:  - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub:  - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Game Results
 

@@ -19,7 +19,7 @@ In this stream, we added a new property to the `Url` model to store the date whe
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/fboucher/azurlshortener
+All the code for this project is available on GitHub: 2d6-dungeon-app - [https://github.com/fboucher/azurlshortener](https://github.com/fboucher/azurlshortener)
 
 ### Game Results
 

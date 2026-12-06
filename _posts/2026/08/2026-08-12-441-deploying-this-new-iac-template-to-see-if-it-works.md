@@ -20,7 +20,7 @@ In this stream, Frank successfully deployed a new budget-friendly Azure infrastr
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### Game Results
 

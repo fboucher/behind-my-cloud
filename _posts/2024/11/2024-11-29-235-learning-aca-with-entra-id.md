@@ -18,7 +18,7 @@ In this stream we were leaning how to use Microsoft Entra ID with a Blazor App d
 
 ### Project
 
-All the code for this project is available on GitHub: learn-aca-entra - https://github.com/FBoucher/learn-aca-entra (note because it's a learning project it won't probably stay there long)
+All the code for this project is available on GitHub: learn-aca-entra - [https://github.com/FBoucher/learn-aca-entra](https://github.com/FBoucher/learn-aca-entra) (note because it's a learning project it won't probably stay there long)
 
 ### Cheers
 

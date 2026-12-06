@@ -20,7 +20,7 @@ Kicked off the stream half-blind after scratching my eye, wrangled Twitch quirks
 
 ### Project
 
-All the code for this project is available on GitHub: my-gpx-activities - https://github.com/FBoucher/my-gpx-activities
+All the code for this project is available on GitHub: my-gpx-activities - [https://github.com/FBoucher/my-gpx-activities](https://github.com/FBoucher/my-gpx-activities)
 
 ### Game Results
 

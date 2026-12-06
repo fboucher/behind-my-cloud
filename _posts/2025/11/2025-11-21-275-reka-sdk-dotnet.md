@@ -20,7 +20,7 @@ Worked through converting reused Reka API models into a proper .NET SDK NuGet pa
 
 ### Project
 
-All the code for this project is available on GitHub: reka-sdk-dotnet - https://github.com/FBoucher/reka-sdk-dotnet
+All the code for this project is available on GitHub: reka-sdk-dotnet - [https://github.com/FBoucher/reka-sdk-dotnet](https://github.com/FBoucher/reka-sdk-dotnet)
 
 ### Game Results
 

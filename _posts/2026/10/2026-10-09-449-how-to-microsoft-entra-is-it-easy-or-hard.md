@@ -20,7 +20,7 @@ In this high-energy stream, Frank introduces his new VS Code extension, **Rainbo
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### Game Results
 

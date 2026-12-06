@@ -1,0 +1,70 @@
+---
+layout: null
+permalink: /search.json
+---
+{%- assign active_projects = site.data.projects | where: "active", true -%}
+{%- assign past_projects = site.data.projects | where: "active", false -%}
+{%- assign ordered_projects = active_projects | concat: past_projects -%}
+{%- assign all_known_cats = "" | split: "" -%}
+{%- assign unmatched_project_id = "" -%}
+{%- assign unmatched_project_name = "" -%}
+{%- for p in ordered_projects -%}
+  {%- if p.include_unmatched -%}
+    {%- assign unmatched_project_id = p.id -%}
+    {%- assign unmatched_project_name = p.name -%}
+  {%- endif -%}
+  {%- for c in p.categories -%}
+    {%- assign c_down = c | downcase -%}
+    {%- assign all_known_cats = all_known_cats | push: c_down -%}
+  {%- endfor -%}
+{%- endfor -%}
+[
+{%- for post in site.posts -%}
+  {%- assign post_project_ids = "" | split: "" -%}
+  {%- assign post_project_names = "" | split: "" -%}
+  {%- assign matched_any_known = false -%}
+  {%- for p in ordered_projects -%}
+    {%- assign p_matched = false -%}
+    {%- for pc in post.categories -%}
+      {%- assign pc_down = pc | downcase | strip -%}
+      {%- if all_known_cats contains pc_down -%}
+        {%- assign matched_any_known = true -%}
+      {%- endif -%}
+      {%- for c in p.categories -%}
+        {%- assign c_down = c | downcase | strip -%}
+        {%- if c_down == pc_down -%}
+          {%- assign p_matched = true -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if p_matched -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if p_matched -%}
+      {%- assign post_project_ids = post_project_ids | push: p.id -%}
+      {%- assign post_project_names = post_project_names | push: p.name -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if post_project_ids.size == 0 and unmatched_project_id != "" and matched_any_known == false -%}
+    {%- assign post_project_ids = post_project_ids | push: unmatched_project_id -%}
+    {%- assign post_project_names = post_project_names | push: unmatched_project_name -%}
+  {%- endif -%}
+  {%- assign raw_excerpt = post.excerpt | split: '<h2 id="replay' | first | split: '<h3 id="replay' | first | split: '<h4 id="replay' | first | split: '<div class="yt-facade' | first -%}
+  {%- assign summary = raw_excerpt | strip_html | normalize_whitespace -%}
+  {%- assign summary_prefix = summary | slice: 0, 8 -%}
+  {%- if summary_prefix == "Summary " -%}
+    {%- assign summary = summary | remove_first: "Summary " -%}
+  {%- endif -%}
+  {%- assign summary = summary | truncate: 280 -%}
+  {
+    "title": {{ post.title | jsonify }},
+    "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "categories": {{ post.categories | jsonify }},
+    "projects": {{ post_project_ids | jsonify }},
+    "projectNames": {{ post_project_names | jsonify }},
+    "summary": {{ summary | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]

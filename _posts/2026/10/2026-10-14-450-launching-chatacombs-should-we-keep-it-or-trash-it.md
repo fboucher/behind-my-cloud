@@ -24,7 +24,7 @@ The stream was intereupted so there are 2 segment
 
 ### Project
 
-All the code for this project is available on GitHub: chatacombs - https://github.com/FBoucher/chatacombs
+All the code for this project is available on GitHub: chatacombs - [https://github.com/FBoucher/chatacombs](https://github.com/FBoucher/chatacombs)
 
 ### Raids
 

@@ -16,7 +16,7 @@ In this stream, we are looking at the new version of GitKraken client v10.0 and 
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6dungeonapp - https://github.com/FBoucher/2d6dungeon
+All the code for this project is available on GitHub: 2d6dungeonapp - [https://github.com/FBoucher/2d6dungeon](https://github.com/FBoucher/2d6dungeon)
 
 ### Game Results
 

@@ -21,7 +21,7 @@ In this live stream session, Fr00k is exploring Authentication 00d authorization
 
 ### Project
 
-All the code for this project is available on GitHub:  - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub:  - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 ### TimeLogs
 

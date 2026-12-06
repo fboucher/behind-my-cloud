@@ -37,7 +37,7 @@ In this live stream session, Frank is creating a sample Blazor Web Assembly (was
 Project
 -------
 
-All the code for this project is available on GitHub: TinyBlazorAdmin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: TinyBlazorAdmin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
 
 ToDos

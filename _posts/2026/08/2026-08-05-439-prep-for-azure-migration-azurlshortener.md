@@ -20,7 +20,7 @@ Frank kicked off Stream #439 by showcasing his new "shout-out" feature for Cloud
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### Raids
 

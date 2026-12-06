@@ -16,7 +16,7 @@ In this stream, Frank is adding creatures to the 2D6 Dungeon App. Creating the d
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6dungeon - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: 2d6dungeon - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Raids
 

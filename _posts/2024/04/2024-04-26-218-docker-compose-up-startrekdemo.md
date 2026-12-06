@@ -16,7 +16,7 @@ In this stream, Frank is sharing how he solve last stream issues by using docker
 
 ### Project
 
-All the code for this project is available on GitHub: startrekdemo - https://github.com/FBoucher/startrekdemo
+All the code for this project is available on GitHub: startrekdemo - [https://github.com/FBoucher/startrekdemo](https://github.com/FBoucher/startrekdemo)
 
 ### Game Results
 

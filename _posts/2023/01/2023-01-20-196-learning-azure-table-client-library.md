@@ -20,7 +20,7 @@ Starting the refactoring of what will become a Minimal API, we change Microsoft.
 
 ### Project
 
-All the code for this project is available on GitHub: readingnotes - https://github.com/FBoucher/readingnotes
+All the code for this project is available on GitHub: readingnotes - [https://github.com/FBoucher/readingnotes](https://github.com/FBoucher/readingnotes)
 
 ### TodDos
 
