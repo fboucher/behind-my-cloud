@@ -20,7 +20,7 @@ Fun stream: I walked through the latest Notebookmark release (v1.1.1), demoed th
 
 ### Project
 
-All the code for this project is available on GitHub: reka-sdk-dotnet - https://github.com/FBoucher/reka-sdk-dotnet
+All the code for this project is available on GitHub: reka-sdk-dotnet - [https://github.com/FBoucher/reka-sdk-dotnet](https://github.com/FBoucher/reka-sdk-dotnet)
 
 ### Game Results
 

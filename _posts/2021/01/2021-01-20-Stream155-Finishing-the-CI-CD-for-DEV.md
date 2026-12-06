@@ -19,7 +19,7 @@ In this live stream session, Frank is working to finish the continuous integrati
 
 ### Project
 
-All the code for this project is available on GitHub: TinyBlazorAdmin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: TinyBlazorAdmin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
 ### TodDos
 

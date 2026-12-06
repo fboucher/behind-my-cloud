@@ -20,7 +20,7 @@ The plan was to ask AI (aka Copilot), to change the look of the doors when conne
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: 2d6-dungeon-app - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Game Results
 

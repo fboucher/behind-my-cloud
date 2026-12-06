@@ -20,7 +20,7 @@ In this session, Frank dove into the .NET MAUI version of NoteBookmark, focusing
 
 ### Project
 
-All the code for this project is available on GitHub: NoteBookmark - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub: NoteBookmark - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)
 
 ### Game Results
 

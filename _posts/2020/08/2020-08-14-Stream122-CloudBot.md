@@ -34,7 +34,7 @@ In this live stream session, Frank is working on the CloudBot project. He will b
 Project
 -------
 
-All the code for this project is available on GitHub: Cloud Bot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: Cloud Bot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 Goals
 -----

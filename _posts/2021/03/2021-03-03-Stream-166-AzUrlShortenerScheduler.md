@@ -19,7 +19,7 @@ In this live stream session, Frank is adding a scheduler to the AzUrlShortener t
 
 ### Project
 
-All the code for this project is available on GitHub: AzUrlShortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: AzUrlShortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 ### TimeLogs
 

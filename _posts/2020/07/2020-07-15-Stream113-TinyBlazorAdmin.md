@@ -36,7 +36,7 @@ In this live stream session, Frank is investigating why the application is crash
 Project
 -------
 
-All the code for this project is available on GitHub: Tiny Blazor Admin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: Tiny Blazor Admin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
 
 Goals

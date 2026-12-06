@@ -20,7 +20,7 @@ Frank kicked off the stream by fixing a navigation bug in his 2D6 Dungeon App, w
 
 ### Project
 
-All the code for this project is available on GitHub: 2d6-dungeon-app - https://github.com/FBoucher/2d6-dungeon-app
+All the code for this project is available on GitHub: 2d6-dungeon-app - [https://github.com/FBoucher/2d6-dungeon-app](https://github.com/FBoucher/2d6-dungeon-app)
 
 ### Game Results
 

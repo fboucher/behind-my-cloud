@@ -21,7 +21,7 @@ In this live stream session, Frank is exploring the Azure PowerShell commands to
 
 ### Project
 
-All the code for this project is available on GitHub: azResourcesBackup - https://github.com/FBoucher/azResourcesBackup
+All the code for this project is available on GitHub: azResourcesBackup - [https://github.com/FBoucher/azResourcesBackup](https://github.com/FBoucher/azResourcesBackup)
 
 ### TodDos
 

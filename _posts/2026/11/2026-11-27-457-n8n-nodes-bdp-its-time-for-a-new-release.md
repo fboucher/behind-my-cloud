@@ -21,4 +21,4 @@ It was a productive Friday double-header as Frank focused on pushing out new rel
 
 ### Project
 
-All the code for this project is available on GitHub: n8n-nodes-bdp - https://github.com/FBoucher/n8n-nodes-bdp
+All the code for this project is available on GitHub: n8n-nodes-bdp - [https://github.com/FBoucher/n8n-nodes-bdp](https://github.com/FBoucher/n8n-nodes-bdp)

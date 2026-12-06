@@ -18,6 +18,6 @@ Starting a new project to learn more about the .NET Aspire experience while deve
 
 ### Project
 
-All the code for this project is available on GitHub:  - https://github.com/FBoucher/NoteBookmark
+All the code for this project is available on GitHub:  - [https://github.com/FBoucher/NoteBookmark](https://github.com/FBoucher/NoteBookmark)
 
 

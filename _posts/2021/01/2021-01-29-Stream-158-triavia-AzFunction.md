@@ -20,7 +20,7 @@ In this live stream session, Frank is joined by Jason to work on the Triavia gam
 
 ### Project
 
-All the code for this project is available on GitHub: triavia - https://github.com/FBoucher/triavia
+All the code for this project is available on GitHub: triavia - [https://github.com/FBoucher/triavia](https://github.com/FBoucher/triavia)
 
 ### TodDos
 

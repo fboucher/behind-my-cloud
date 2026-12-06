@@ -19,7 +19,7 @@ In this live coding stream we start by calling a Azure Function from an Blazor W
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### TodDos
 

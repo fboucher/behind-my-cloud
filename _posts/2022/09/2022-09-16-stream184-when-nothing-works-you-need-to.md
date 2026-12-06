@@ -18,7 +18,7 @@ In this live stream session, Frank is doing his best to not drop everything ther
 
 ### Project
 
-All the code for this project is available on GitHub: azurlshortener - https://github.com/FBoucher/azurlshortener
+All the code for this project is available on GitHub: azurlshortener - [https://github.com/FBoucher/azurlshortener](https://github.com/FBoucher/azurlshortener)
 
 ### TodDos
 

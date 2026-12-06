@@ -1,0 +1,85 @@
+{%- assign post_categories = page.categories -%}
+{%- if post_categories and post_categories.size > 0 -%}
+  {%- assign seen_anchors = "|" -%}
+  {%- capture project_badges -%}
+    {%- if site.data.projects -%}
+      {%- for cat in post_categories -%}
+        {%- assign cat_lower = cat | downcase | strip -%}
+        {%- for p in site.data.projects -%}
+          {%- assign p_id = p.id | default: p.slug -%}
+          {%- assign p_id_lower = p_id | downcase -%}
+          {%- assign matched = false -%}
+          {%- if p_id_lower == cat_lower -%}
+            {%- assign matched = true -%}
+          {%- elsif p.categories -%}
+            {%- for alias in p.categories -%}
+              {%- assign alias_lower = alias | downcase -%}
+              {%- if alias_lower == cat_lower -%}
+                {%- assign matched = true -%}
+                {%- break -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endif -%}
+          {%- if matched -%}
+            {%- assign anchor_token = "|" | append: p_id | append: "|" -%}
+            {%- unless seen_anchors contains anchor_token -%}
+              {%- assign seen_anchors = seen_anchors | append: p_id | append: "|" -%}
+              <span class="post-project-group">
+                <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: p_id | relative_url }}">
+                  <span class="post-badge-label">Project:</span> {{ p.name | default: p.title | default: cat | escape }}
+                </a>
+                {%- assign proj_repo = p.github | default: p.repo | default: p.github_url -%}
+                {%- if proj_repo and proj_repo != "" -%}
+                  <a class="post-badge post-badge-repo" href="{{ proj_repo | replace: 'http://', 'https://' }}" target="_blank" rel="noopener noreferrer">
+                    GitHub <span aria-hidden="true">&#8599;</span>
+                  </a>
+                {%- endif -%}
+              </span>
+            {%- endunless -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+
+      {%- if seen_anchors == "|" -%}
+        {%- for p in site.data.projects -%}
+          {%- if p.include_unmatched -%}
+            {%- assign p_id = p.id | default: p.slug -%}
+            {%- assign seen_anchors = seen_anchors | append: p_id | append: "|" -%}
+            <span class="post-project-group">
+              <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: p_id | relative_url }}">
+                <span class="post-badge-label">Project:</span> {{ p.name | default: p.title | escape }}
+              </a>
+              {%- assign proj_repo = p.github | default: p.repo | default: p.github_url -%}
+              {%- if proj_repo and proj_repo != "" -%}
+                <a class="post-badge post-badge-repo" href="{{ proj_repo | replace: 'http://', 'https://' }}" target="_blank" rel="noopener noreferrer">
+                  GitHub <span aria-hidden="true">&#8599;</span>
+                </a>
+              {%- endif -%}
+            </span>
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endif -%}
+
+    {%- if seen_anchors == "|" -%}
+      {%- for cat in post_categories -%}
+        {%- assign proj_anchor = cat | slugify -%}
+        {%- assign anchor_token = "|" | append: proj_anchor | append: "|" -%}
+        {%- unless seen_anchors contains anchor_token -%}
+          {%- assign seen_anchors = seen_anchors | append: proj_anchor | append: "|" -%}
+          <span class="post-project-group">
+            <a class="post-badge post-badge-project" href="{{ '/projects/#' | append: proj_anchor | relative_url }}">
+              <span class="post-badge-label">Project:</span> {{ cat | escape }}
+            </a>
+          </span>
+        {%- endunless -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  {%- assign project_badges = project_badges | strip -%}
+  {%- if project_badges != "" -%}
+  <div class="post-projects" aria-label="Stream project">{{ project_badges }}</div>
+  {%- endif -%}
+{%- endif -%}

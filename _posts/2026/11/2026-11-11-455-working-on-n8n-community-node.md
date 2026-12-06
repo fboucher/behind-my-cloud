@@ -20,7 +20,7 @@ In this stream, Frank made great progress on his n8n community node for the Schn
 
 ### Project
 
-All the code for this project is available on GitHub: n8n-nodes-bdp - https://github.com/FBoucher/n8n-nodes-bdp
+All the code for this project is available on GitHub: n8n-nodes-bdp - [https://github.com/FBoucher/n8n-nodes-bdp](https://github.com/FBoucher/n8n-nodes-bdp)
 
 ### Raids
 

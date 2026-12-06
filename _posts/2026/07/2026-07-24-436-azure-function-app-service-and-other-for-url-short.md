@@ -20,7 +20,7 @@ Frank exploring cost-efficient ways to host his URL shortener, weighing options 
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### Game Results
 

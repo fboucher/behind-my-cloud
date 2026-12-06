@@ -19,7 +19,7 @@ In this stream, we planned for doing some project maintenance reviewing a PR on 
 
 ### Project
 
-All the code for this project is available on GitHub: startrek-demo - https://github.com/FBoucher/startrek-demo
+All the code for this project is available on GitHub: startrek-demo - [https://github.com/FBoucher/startrek-demo](https://github.com/FBoucher/startrek-demo)
 
 ### TodDos
 

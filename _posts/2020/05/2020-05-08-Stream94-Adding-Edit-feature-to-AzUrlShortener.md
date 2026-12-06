@@ -36,7 +36,7 @@ In this live stream session, Frank is working on the project Azure Url Shortener
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Url Shortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: Azure Url Shortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 
 Goals

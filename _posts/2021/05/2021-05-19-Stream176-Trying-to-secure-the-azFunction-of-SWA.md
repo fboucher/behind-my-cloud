@@ -21,7 +21,7 @@ In this live stream session, Frank continues to explore the security of the #Azu
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### TodDos
 

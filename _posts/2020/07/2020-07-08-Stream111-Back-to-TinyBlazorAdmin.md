@@ -36,5 +36,5 @@ In this live stream session, Frank is bringing all the code created in the previ
 
 Project
 -------
-All the code for this project is available on GitHub: Tiny Blazor Admin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: Tiny Blazor Admin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 

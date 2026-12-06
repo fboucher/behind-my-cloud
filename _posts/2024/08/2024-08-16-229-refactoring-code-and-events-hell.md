@@ -18,7 +18,7 @@ After learning better how events works in Blazor components we started a big ref
 
 ### Project
 
-All the code for this project is available on GitHub:  - https://github.com/FBoucher/
+All the code for this project is available on GitHub:  - [https://github.com/FBoucher/](https://github.com/FBoucher/)
 
 ### Game Results
 

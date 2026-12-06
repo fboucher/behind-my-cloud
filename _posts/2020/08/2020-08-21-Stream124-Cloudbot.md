@@ -32,7 +32,7 @@ In this live stream session, Frank is making great progress on the co-host funct
 Project
 -------
 
-All the code for this project is available on GitHub: Cloud Bot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: Cloud Bot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 
 Goals

@@ -19,7 +19,7 @@ In this video, I'm looking at a GitHub repo that I could use for an upcoming pre
 
 ### Project
 
-All the code for this project is available on GitHub: https://github.com/education/codespaces-project-template-dotnet#create-your-portfolio
+All the code for this project is available on GitHub: [https://github.com/education/codespaces-project-template-dotnet#create-your-portfolio](https://github.com/education/codespaces-project-template-dotnet#create-your-portfolio)
 
 ### TodDos
 

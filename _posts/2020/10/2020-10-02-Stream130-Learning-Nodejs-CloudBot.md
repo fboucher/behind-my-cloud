@@ -22,7 +22,7 @@ In this live stream session, Frank is adding ToDo management to the chat bot amd
 
 ## Project
 
-All the code for this project is available on GitHub: Cloudbot - https://github.com/FBoucher/Cloudbot
+All the code for this project is available on GitHub: Cloudbot - [https://github.com/FBoucher/Cloudbot](https://github.com/FBoucher/Cloudbot)
 
 ## TimeLogs
 

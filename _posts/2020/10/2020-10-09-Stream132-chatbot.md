@@ -24,7 +24,7 @@ In this live stream session, Frank is adding a recurring save to file to the cha
 
 Project
 -------
-All the code for this project is available on GitHub: Cloud Bot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: Cloud Bot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 
 ## TodDos

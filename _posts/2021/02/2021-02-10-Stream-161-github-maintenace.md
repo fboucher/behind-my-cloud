@@ -21,7 +21,7 @@ In this live stream session, Frank is maintaining and looking at PRs for the pro
 
 ### Project
 
-All the code for this project is available on GitHub: github - https://github.com/FBoucher/github
+All the code for this project is available on GitHub: github - [https://github.com/FBoucher/github](https://github.com/FBoucher/github)
 
 ### TodDos
 

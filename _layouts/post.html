@@ -6,16 +6,43 @@ layout: default
   <header class="post-header">
     <h1 class="post-title" itemprop="name headline">{{ page.title }}</h1>
     <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time>{% if page.author %} • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{{ page.author }}</span></span>{% endif %}</p>
-    
+
+    {% include post-project-links.html %}
+
+    {% if page.tags and page.tags.size > 0 %}
     <ul class="tags">
         {% for tag in page.tags %}
             <li class="tag">{{ tag }}</li>
         {% endfor %}
     </ul>
+    {% endif %}
   </header>
 
   <div class="post-content" itemprop="articleBody">
     {{ content }}
   </div>
+
+  {% if page.previous.url or page.next.url %}
+  <nav class="post-nav" aria-label="Stream navigation">
+    <div class="post-nav-item post-nav-prev">
+      {% if page.previous.url %}
+      <a class="post-nav-link" href="{{ page.previous.url | relative_url }}" rel="prev">
+        <span class="post-nav-direction">&larr; Previous Stream</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
+        <span class="post-nav-date">{{ page.previous.date | date: "%b %-d, %Y" }}</span>
+      </a>
+      {% endif %}
+    </div>
+    <div class="post-nav-item post-nav-next">
+      {% if page.next.url %}
+      <a class="post-nav-link" href="{{ page.next.url | relative_url }}" rel="next">
+        <span class="post-nav-direction">Next Stream &rarr;</span>
+        <span class="post-nav-title">{{ page.next.title }}</span>
+        <span class="post-nav-date">{{ page.next.date | date: "%b %-d, %Y" }}</span>
+      </a>
+      {% endif %}
+    </div>
+  </nav>
+  {% endif %}
 
 </article>

@@ -21,7 +21,7 @@ In this live stream session, Frank and Jason are working on the project Triavia 
 
 ### Project
 
-All the code for this project is available on GitHub: triavia - https://github.com/FBoucher/triavia
+All the code for this project is available on GitHub: triavia - [https://github.com/FBoucher/triavia](https://github.com/FBoucher/triavia)
 
 ### TodDos
 

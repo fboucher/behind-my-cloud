@@ -19,7 +19,7 @@ In this live coding stream we do a tour of some open source projects to look at 
 
 ### Project
 
-All the code for this project is available on GitHub: learning - https://github.com/FBoucher/learning
+All the code for this project is available on GitHub: learning - [https://github.com/FBoucher/learning](https://github.com/FBoucher/learning)
 
 ### TodDos
 

@@ -19,7 +19,7 @@ In this stream Frank is sharing some cool milestones for AzUrlshortener.
 
 ### Project
 
-All the code for this project is available on GitHub: AzUrlshortener - https://github.com/microsoft/AzUrlshortener
+All the code for this project is available on GitHub: AzUrlshortener - [https://github.com/microsoft/AzUrlshortener](https://github.com/microsoft/AzUrlshortener)
 
 ### TodDos
 

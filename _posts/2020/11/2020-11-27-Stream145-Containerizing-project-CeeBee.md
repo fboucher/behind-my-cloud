@@ -31,7 +31,7 @@ In this live stream session, Frank is containerizing the chatbot used during the
 
 ## Project
 
-All the code for this project is available on GitHub: CLoudBot - https://github.com/FBoucher/CLoudBot
+All the code for this project is available on GitHub: CLoudBot - [https://github.com/FBoucher/CLoudBot](https://github.com/FBoucher/CLoudBot)
 
 ## TodDos
 

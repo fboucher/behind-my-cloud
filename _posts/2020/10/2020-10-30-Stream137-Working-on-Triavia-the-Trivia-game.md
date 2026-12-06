@@ -23,7 +23,7 @@ In this live stream session, Jason and Frank decided to use TypeScript as the la
 
 ## Project
 
-All the code for this project is available on GitHub: triavia - https://github.com/FBoucher/triavia
+All the code for this project is available on GitHub: triavia - [https://github.com/FBoucher/triavia](https://github.com/FBoucher/triavia)
 
 ## TodDos
 

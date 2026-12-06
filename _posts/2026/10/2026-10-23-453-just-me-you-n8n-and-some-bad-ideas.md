@@ -20,7 +20,7 @@ In this episode, Frank dives into the world of automation with n8n, exploring ho
 
 ### Project
 
-All the code for this project is available on GitHub: n8n-bdp - https://github.com/FBoucher/n8n-bdp
+All the code for this project is available on GitHub: n8n-bdp - [https://github.com/FBoucher/n8n-bdp](https://github.com/FBoucher/n8n-bdp)
 
 ### Subscribers
 

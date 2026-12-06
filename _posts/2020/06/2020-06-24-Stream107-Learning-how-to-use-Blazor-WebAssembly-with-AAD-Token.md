@@ -38,7 +38,7 @@ In this live stream session, Frank is working on improving the security for the 
 Project
 -------
 
-All the code for this project is available on GitHub: Azure Url Shortener - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: Azure Url Shortener - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
 
 

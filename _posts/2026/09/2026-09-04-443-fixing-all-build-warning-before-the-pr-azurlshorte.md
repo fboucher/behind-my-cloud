@@ -20,7 +20,7 @@ After a relaxing two-week vacation in Italy, Frank is back and diving straight i
 
 ### Project
 
-All the code for this project is available on GitHub: azUrlShortener - https://github.com/FBoucher/azUrlShortener
+All the code for this project is available on GitHub: azUrlShortener - [https://github.com/FBoucher/azUrlShortener](https://github.com/FBoucher/azUrlShortener)
 
 ### Subscribers
 

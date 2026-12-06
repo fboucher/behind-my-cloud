@@ -36,7 +36,7 @@ In this live stream session, Frank is adding an Azure Key Vault do keep the secr
 Project
 -------
 
-All the code for this project is available on GitHub: Tiny Blazor Admin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: Tiny Blazor Admin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
 
 Goals

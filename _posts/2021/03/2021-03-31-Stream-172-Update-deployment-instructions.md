@@ -19,7 +19,7 @@ In this live stream session, Frank is starting a script to finish the deployment
 
 ### Project
 
-All the code for this project is available on GitHub: AzUrlShortener - https://github.com/FBoucher/AzUrlShortener
+All the code for this project is available on GitHub: AzUrlShortener - [https://github.com/FBoucher/AzUrlShortener](https://github.com/FBoucher/AzUrlShortener)
 
 ### TimeLogs
     00:00:00 Intro

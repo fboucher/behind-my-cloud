@@ -33,7 +33,7 @@ In this live stream session, Frank is Learning how the Chart component of the Sy
 
 ## Project
 
-All the code for this project is available on GitHub: TinyBlazorAdmin - https://github.com/FBoucher/TinyBlazorAdmin
+All the code for this project is available on GitHub: TinyBlazorAdmin - [https://github.com/FBoucher/TinyBlazorAdmin](https://github.com/FBoucher/TinyBlazorAdmin)
 
 ## TodDos
 

@@ -20,7 +20,7 @@ In this live stream session, Frank is
 
 
 
-All the code for this project is available on GitHub: AzUnzipEverything - https://github.com/FBoucher/AzUnzipEverything
+All the code for this project is available on GitHub: AzUnzipEverything - [https://github.com/FBoucher/AzUnzipEverything](https://github.com/FBoucher/AzUnzipEverything)
 
 ## TodDos
 

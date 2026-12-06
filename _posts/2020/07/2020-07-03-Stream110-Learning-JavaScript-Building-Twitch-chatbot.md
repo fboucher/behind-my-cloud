@@ -40,7 +40,7 @@ In this live stream session, Frank is working on the project Cloud Bot a Twitch 
 Project
 -------
 
-All the code for this project is available on GitHub: CloudBot - https://github.com/FBoucher/CloudBot
+All the code for this project is available on GitHub: CloudBot - [https://github.com/FBoucher/CloudBot](https://github.com/FBoucher/CloudBot)
 
 
 
