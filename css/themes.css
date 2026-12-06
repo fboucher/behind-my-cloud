@@ -433,6 +433,110 @@ ul.navbar li.active a, ul.navbar li a:hover {
     margin-top: 20px;
 }
 
+/* --- YOUTUBE CLICK-TO-LOAD FACADE --- */
+.yt-facade {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    aspect-ratio: 16 / 9;
+    margin: 15px auto;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #000;
+    border: var(--border-style);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.yt-facade-button,
+.yt-facade iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.yt-facade-button {
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* Reset the Slate theme's framed images; cover crops hqdefault's black bars */
+.yt-facade-button img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    object-fit: cover;
+}
+
+.yt-facade-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 68px;
+    height: 48px;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s;
+}
+
+.yt-facade-play rect {
+    fill: var(--accent-color);
+    stroke: #fff;
+    stroke-width: 2px;
+}
+
+/* Dark glyph outline keeps the triangle readable on light accent colours */
+.yt-facade-play path {
+    fill: #fff;
+    stroke: #000;
+    stroke-width: 1.5px;
+}
+
+.yt-facade-button:hover .yt-facade-play,
+.yt-facade-button:focus-visible .yt-facade-play {
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+/* Drawn inside the frame so overflow: hidden doesn't clip it */
+.yt-facade-button:focus-visible {
+    outline: none;
+}
+
+.yt-facade-button:focus-visible::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border: 4px solid var(--accent-color);
+    box-shadow: inset 0 0 0 2px #fff;
+    border-radius: var(--border-radius);
+}
+
+/* Fallback for RSS readers and visitors without JavaScript */
+.yt-facade-link {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px;
+    text-align: center;
+    background: var(--card-bg);
+}
+
+.yt-js .yt-facade-link {
+    display: none;
+}
+
 /* --- PROJECTS PAGE STYLING (Theme-Aware) --- */
 .project-toc {
     columns: 2;
