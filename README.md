@@ -92,3 +92,8 @@ A simple Azure Function to Unzip files from a blob storage to another one
 
 
 ---
+
+
+## Run it Locally
+
+You can run it locallu with a `docker compose up -d` or if you have jekyll installed `bundle install` and `bundle exec jekyll serve`. There also a devContainer that you can use. 
