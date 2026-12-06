@@ -16,7 +16,21 @@
     <link rel="stylesheet" href="{{ '/css/themes.css' | relative_url }}">
     <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?">
     <script src="{{ '/js/youtube-facade.js' | relative_url }}"></script>
+{%- if page.featured-image != blank and page.image == blank -%}
+  {%- assign fallback_image = page.featured-image | absolute_url | escape -%}
+  {%- capture seo_output %}{% seo %}{% endcapture -%}
+  {%- assign summary_card_tag = '<meta name="twitter:card" content="summary" />' -%}
+  {%- if seo_output contains summary_card_tag -%}
+    {{ seo_output | replace_first: summary_card_tag, '<meta name="twitter:card" content="summary_large_image" />' }}
+  {%- else -%}
+    {{ seo_output }}
+    <meta name="twitter:card" content="summary_large_image" />
+  {%- endif %}
+    <meta property="og:image" content="{{ fallback_image }}" />
+    <meta name="twitter:image" content="{{ fallback_image }}" />
+{%- else -%}
 {% seo %}
+{%- endif -%}
   </head>
 
   <body class="theme-cloudy mode-light"> <!-- Defaults -->
