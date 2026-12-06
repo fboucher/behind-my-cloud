@@ -1,10 +1,29 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: "en-US" }}" class="theme-cloudy mode-light">
 
   <head>
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      (function() {
+        var validThemes = ['cloudy', 'retro', 'terminal'];
+        var validModes = ['light', 'dark'];
+        var savedTheme = null;
+        var savedMode = null;
+        try {
+          savedTheme = localStorage.getItem('selected-theme');
+          savedMode = localStorage.getItem('selected-mode');
+        } catch (e) {}
+        var theme = validThemes.indexOf(savedTheme) !== -1 ? savedTheme : 'cloudy';
+        var mode = validModes.indexOf(savedMode) !== -1
+          ? savedMode
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var root = document.documentElement;
+        root.classList.remove('theme-cloudy', 'theme-retro', 'theme-terminal', 'mode-light', 'mode-dark');
+        root.classList.add('theme-' + theme, 'mode-' + mode);
+      })();
+    </script>
     
     <!-- Google Fonts for Themes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,19 +39,36 @@
   </head>
 
   <body class="theme-cloudy mode-light"> <!-- Defaults -->
+    <script>
+      (function() {
+        var root = document.documentElement;
+        document.body.classList.remove('theme-cloudy', 'theme-retro', 'theme-terminal', 'mode-light', 'mode-dark');
+        ['theme-cloudy', 'theme-retro', 'theme-terminal', 'mode-light', 'mode-dark'].forEach(function(cls) {
+          if (root.classList.contains(cls)) document.body.classList.add(cls);
+        });
+      })();
+    </script>
     <div id="retro-scanlines"></div>
 
     <!-- THEME SWITCHER -->
     <div id="theme-panel">
-      <div class="panel-toggle" onclick="toggleThemeMenu(event)">🎨</div>
-      <div id="theme-content" class="panel-content">
+      <button
+        id="theme-toggle-btn"
+        type="button"
+        class="panel-toggle"
+        aria-label="Theme and appearance settings"
+        aria-expanded="false"
+        aria-controls="theme-content"
+        onclick="toggleThemeMenu(event)"
+      >🎨</button>
+      <div id="theme-content" class="panel-content" role="region" aria-label="Theme options">
         <h4>Design Style</h4>
-        <button onclick="setTheme('retro')">🕹️ Retro</button>
-        <button onclick="setTheme('cloudy')">☁️ Cloudy</button>
-        <button onclick="setTheme('terminal')">💻 Terminal</button>
+        <button type="button" data-theme="retro" onclick="setTheme('retro')">🕹️ Retro</button>
+        <button type="button" data-theme="cloudy" onclick="setTheme('cloudy')">☁️ Cloudy</button>
+        <button type="button" data-theme="terminal" onclick="setTheme('terminal')">💻 Terminal</button>
         <hr>
         <h4>Appearance</h4>
-        <button id="mode-toggle" onclick="toggleMode()">🌙 Dark Mode</button>
+        <button type="button" id="mode-toggle" onclick="toggleMode()">🌙 Dark Mode</button>
       </div>
     </div>
 
@@ -85,72 +121,95 @@
     {% endif %}
 
     <script>
-      function toggleThemeMenu(event) {
-        event.stopPropagation();
-        document.getElementById('theme-content').classList.toggle('active');
+      function setThemeMenuOpen(isOpen) {
+        const content = document.getElementById('theme-content');
+        const toggleBtn = document.getElementById('theme-toggle-btn');
+        if (content) content.classList.toggle('active', isOpen);
+        if (toggleBtn) toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       }
 
-      function setTheme(theme) {
-        document.body.classList.remove('theme-retro', 'theme-cloudy', 'theme-terminal');
-        document.body.classList.add('theme-' + theme);
-        localStorage.setItem('selected-theme', theme);
+      function toggleThemeMenu(event) {
+        event.stopPropagation();
+        const content = document.getElementById('theme-content');
+        const isOpen = content ? !content.classList.contains('active') : false;
+        setThemeMenuOpen(isOpen);
+      }
+
+      function applyThemeUI(theme) {
+        [document.documentElement, document.body].forEach(function(el) {
+          el.classList.remove('theme-retro', 'theme-cloudy', 'theme-terminal');
+          el.classList.add('theme-' + theme);
+        });
 
         // Mascot swap logic
         const mascot = document.getElementById('mascot-img');
-        if (theme === 'retro') {
-          mascot.src = '/medias/ceebee_surprised.png';
-        } else if (theme === 'terminal') {
-          mascot.src = '/medias/hicloud.png';
-        } else {
-          mascot.src = '/medias/ceebee.png';
+        if (mascot) {
+          if (theme === 'retro') {
+            mascot.src = '/medias/ceebee_surprised.png';
+          } else if (theme === 'terminal') {
+            mascot.src = '/medias/hicloud.png';
+          } else {
+            mascot.src = '/medias/ceebee.png';
+          }
         }
 
-        // Close menu after selection
-        const content = document.getElementById('theme-content');
-        if (content) content.classList.remove('active');
+        document.querySelectorAll('#theme-content button[data-theme]').forEach(function(btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-theme') === theme ? 'true' : 'false');
+        });
+      }
+
+      function setTheme(theme) {
+        applyThemeUI(theme);
+        try { localStorage.setItem('selected-theme', theme); } catch (e) {}
+        setThemeMenuOpen(false);
+      }
+
+      function applyModeUI(mode) {
+        const isDark = mode === 'dark';
+        [document.documentElement, document.body].forEach(function(el) {
+          el.classList.toggle('mode-dark', isDark);
+          el.classList.toggle('mode-light', !isDark);
+        });
+        const toggleBtn = document.getElementById('mode-toggle');
+        if (toggleBtn) toggleBtn.innerText = isDark ? '☀️ Light Mode' : '🌙 Dark Mode';
       }
 
       function toggleMode() {
-        const isDark = document.body.classList.contains('mode-dark');
-        if (isDark) {
-          document.body.classList.remove('mode-dark');
-          document.body.classList.add('mode-light');
-          localStorage.setItem('selected-mode', 'light');
-          document.getElementById('mode-toggle').innerText = '🌙 Dark Mode';
-        } else {
-          document.body.classList.remove('mode-light');
-          document.body.classList.add('mode-dark');
-          localStorage.setItem('selected-mode', 'dark');
-          document.getElementById('mode-toggle').innerText = '☀️ Light Mode';
-        }
+        const isDark = document.documentElement.classList.contains('mode-dark');
+        const nextMode = isDark ? 'light' : 'dark';
+        applyModeUI(nextMode);
+        try { localStorage.setItem('selected-mode', nextMode); } catch (e) {}
       }
 
       // Close menu when clicking anywhere else
       document.addEventListener('click', function(event) {
         const panel = document.getElementById('theme-panel');
         if (panel && !panel.contains(event.target)) {
-          const content = document.getElementById('theme-content');
-          if (content) content.classList.remove('active');
+          setThemeMenuOpen(false);
         }
       });
 
-      // Initialize
-      (function() {
-        const savedTheme = localStorage.getItem('selected-theme') || 'cloudy';
-        const savedMode = localStorage.getItem('selected-mode') || 'light';
-        
-        setTheme(savedTheme);
-        if (savedMode === 'dark') {
-          document.body.classList.add('mode-dark');
-          document.body.classList.remove('mode-light');
-          const toggleBtn = document.getElementById('mode-toggle');
-          if (toggleBtn) toggleBtn.innerText = '☀️ Light Mode';
-        } else {
-          document.body.classList.add('mode-light');
-          document.body.classList.remove('mode-dark');
-          const toggleBtn = document.getElementById('mode-toggle');
-          if (toggleBtn) toggleBtn.innerText = '🌙 Dark Mode';
+      // Close menu on Escape and return focus to toggle button
+      document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+          const content = document.getElementById('theme-content');
+          if (content && content.classList.contains('active')) {
+            setThemeMenuOpen(false);
+            const toggleBtn = document.getElementById('theme-toggle-btn');
+            if (toggleBtn) toggleBtn.focus();
+          }
         }
+      });
+
+      // Sync UI controls with classes already applied in <head>
+      (function() {
+        const root = document.documentElement;
+        const activeTheme = root.classList.contains('theme-retro')
+          ? 'retro'
+          : (root.classList.contains('theme-terminal') ? 'terminal' : 'cloudy');
+        const activeMode = root.classList.contains('mode-dark') ? 'dark' : 'light';
+        applyThemeUI(activeTheme);
+        applyModeUI(activeMode);
       })();
     </script>
 
