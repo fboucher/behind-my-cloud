@@ -895,6 +895,35 @@ body.theme-terminal.mode-dark .post-nav-link:focus-visible {
     }
 }
 
+/* --- ARCHIVE YEAR JUMP BAR --- */
+.archive-year-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 12px 0 24px;
+    padding: 8px 12px;
+    background: var(--card-bg);
+    border: var(--border-style);
+    border-radius: var(--border-radius);
+    font-family: var(--heading-font);
+    font-size: 0.9em;
+}
+
+.archive-year-nav a {
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.archive-year-nav a:hover {
+    text-decoration: underline;
+}
+
+.archive-year-sep {
+    opacity: 0.5;
+    user-select: none;
+}
+
 /* --- ARCHIVE SEARCH & FILTER BAR --- */
 .archive-search-wrap {
     margin: 20px 0 24px 0;

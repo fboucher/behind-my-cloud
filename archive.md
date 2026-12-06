@@ -69,9 +69,13 @@ permalink: /archive/
 </div>
 
 <div id="archive-default-list">
+<nav class="archive-year-nav" aria-label="Jump to year">
+{% for curYear in postsByYear %}<a href="#year-{{ curYear.name }}">{{ curYear.name }}</a>{% unless forloop.last %} <span class="archive-year-sep" aria-hidden="true">&middot;</span> {% endunless %}{% endfor %}
+</nav>
+
 {% for curYear in postsByYear %}
-<h2 id="{{ curYear.name }}-ref">{{ curYear.name }}</h2>
-{% assign postsByYearMonth = curYear.items | group_by_exp:"post", "post.date | date: '%B'"  %}
+<h2 id="year-{{ curYear.name }}">{{ curYear.name }}</h2>
+{% assign postsByYearMonth = curYear.items | group_by_exp:"post", "post.date | date: '%B'" %}
 {% for curMonth in postsByYearMonth %}
 <h3>{{ curMonth.name }}</h3>
 <ul>

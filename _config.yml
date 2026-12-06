@@ -13,4 +13,4 @@ paginate_path: "/page/:num/"
 
 
 markdown: kramdown
-repository: fboucher/stream-projects
+repository: fboucher/behind-my-cloud
