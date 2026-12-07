@@ -1,7 +1,7 @@
 {%- assign video_title = include.title | default: page.title | escape -%}
 <div class="yt-facade">
 <button type="button" class="yt-facade-button" data-video-id="{{ include.id }}" data-video-title="{{ video_title }}" aria-label="Play video: {{ video_title }}">
-<img src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+<img src="https://i.ytimg.com/vi/{{ include.id }}/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" onload="if(this.naturalWidth<=120)this.onerror()" onerror="this.onload=this.onerror=null;this.src='https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg'">
 <svg class="yt-facade-play" viewBox="0 0 68 48" aria-hidden="true" focusable="false"><rect width="68" height="48" rx="10"/><path d="M27 14v20l18-10z"/></svg>
 </button>
 <a class="yt-facade-link" href="https://www.youtube.com/watch?v={{ include.id }}">Watch on YouTube</a>
