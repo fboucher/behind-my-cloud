@@ -479,6 +479,11 @@ ul.navbar li {
     line-height: normal !important;
 }
 
+/* bmc.css paints the active <li> itself; only the rounded <a> should be highlighted */
+ul.navbar li.active {
+    background-color: transparent !important;
+}
+
 ul.navbar li.active a, ul.navbar li a:hover {
     background-color: var(--accent-color) !important;
     color: #fff !important;
@@ -546,8 +551,11 @@ ul.navbar li.active a, ul.navbar li a:hover {
     cursor: pointer;
 }
 
-/* Reset the Slate theme's framed images; cover crops hqdefault's black bars */
-.yt-facade-button img {
+/* Reset the Slate theme's framed images; cover crops hqdefault's black bars.
+   The #main_content selector is needed to beat "#main_content img { height: auto }",
+   which otherwise lets the 4:3 image overflow the 16:9 frame and get cut off. */
+.yt-facade-button img,
+#main_content .yt-facade-button img {
     display: block;
     width: 100%;
     height: 100%;
