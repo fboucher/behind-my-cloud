@@ -14,6 +14,10 @@ Frank spent the stream upgrading AzUrlShortener to .NET Aspire v17 while having 
 
 ## Replay
 
+Part 1
+{% include youtube.html id="PqSoyUed9mY" %}
+
+Part 2
 {% include youtube.html id="F-aglqSYAJs" %}
 
 <br/><!--more-->
